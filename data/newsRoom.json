@@ -1,5 +1,30 @@
 [
+  
   {
+    "title": "Three NGNLab Papers to Be Presented at IEEE COMSNETS 2027, Bangalore",
+    "about": "TThree research papers from NGNLab, Anna University, have been accepted for presentation at the 19th IEEE International Conference on Communication Systems and Networks (COMSNETS 2027), to be held in Bangalore, India, from January 5-9, 2027. The accepted papers are 'BATS: A Behavior-Aware Telemetry Security Framework for UAV-Assisted O-RAN Control Loops', co-authored by Gunasekaran Raja, Karthikeyan Arunachalam, Ajay Mahesh Saritha, Maria Steve Suresh, Krishna Prasath Ramakrishnan, Ganesh Veeramani, and Kapal Dev; 'CURE: A Context and Urgency Aware Traffic Scheduler for 5G UPF Flow Management', co-authored by Karthikeyan Arunachalam, Subhasini Paulpandi, Amsa S, and Gunasekaran Raja; and 'ALMANS: Adaptive Lagrangian Multi-Agent RL for B5G Network Slicing with Heterogeneous QoS Constraints', co-authored by Gunasekaran Raja, Arihanth Parswanath Anathakumar, and Swaminathan R.",
+    "images": [
+      "./assets/img/comsnets.png"
+    ],
+    "year": 2027
+    },    
+  {
+    "title": "NGNLab Paper to Be Presented at IEEE GLOBECOM 2026, Macau, China",
+    "about": "The paper 'AIRA: Adaptive Intelligent Resource Allocation Framework for Integrated Sensing and Communication in O-RAN', co-authored by Gunasekaran Raja, Karthikeyan Arunachalam, Hirthik Raj Anandh, Sachin Senthilvel Kaliyannan, and Kapal Dev, will be presented at the 2026 IEEE Global Communications Conference (GLOBECOM 2026), to be held in Macau, China, from December 7-11, 2026.",
+    "images": [
+      "./assets/img/GLOBECOM_11.png"
+    ],
+    "year": 2026
+    }, 
+  {
+    "title": "NGNs Visit Munster Technological University, Ireland, under Erasmus+ Mobility Programme",
+    "about": "Hari Krishna and Suresh Kumar from NGNLab, Anna University, are visiting Munster Technological University (MTU), Ireland, from January to April 2027 under the Erasmus+ International Credit Mobility Programme. The visit will provide the students with international academic exposure, opportunities to interact with faculty and students, experience different learning environments, and broaden their academic, technical, and cross-cultural perspectives.",
+    "images": [
+      "./assets/img/mtu.png"
+    ],
+    "year": 2027
+    },
+      {
     "title": "NGNs Secure Government of India Research Internships in Quantum Communications",
     "about": "Mr. Hari Krishna Ponnuswamy, Ms. Pooja Vetriselvan, and Ms. Suganthi Mani from NGNLab, Anna University, have secured six-month Work-Based Learning Research Internships supported by the Government of India. As part of the internship, they will conduct research on Quantum Technologies for Communications at the Education and Research Network (ERNET) at the IIT Madras Research Park, Chennai, India.",
     "images": [
