@@ -1,4 +1,32 @@
 [  
+    
+    {
+    "title": "ALMANS: Adaptive Lagrangian Multi-Agent RL for B5G Network Slicing with Heterogeneous QoS Constraints",
+    "author": "Gunasekaran Raja, Arihanth Parswanath Ananthakumar, Swaminathan R",
+    "conference": "IEEE COMSNETS 19th International Conference on COMmunication Systems and NETworks (COMSNETS), Bangalore, India, Jan. 5-9, 2027",
+    "doi": "#",
+    "year": "2027",
+    "domain": ["UAV"],
+    "selective": true   
+    },    
+    {
+    "title": "CURE: A Context and Urgency Aware Traffic Scheduler for 5G UPF Flow Management",
+    "author": "Karthikeyan Arunachalam, Suraj Natarajan, Subhasini Paulpandi, Amsa S, Gunasekaran Raja",
+    "conference": "IEEE COMSNETS 19th International Conference on COMmunication Systems and NETworks (COMSNETS), Bangalore, India, Jan. 5-9, 2027",
+    "doi": "#",
+    "year": "2027",
+    "domain": ["UAV"],
+    "selective": true   
+    },
+    {
+    "title": "BATS: A Behavior-Aware Telemetry Security Framework for UAV-Assisted O-RAN Control Loops",
+    "author": "Gunasekaran Raja, Karthikeyan Arunachalam, Ajay Mahesh Saritha, Maria Steve Suresh, Krishna Prasath Ramakrishnan, Ganesh Veeramani6, Swaminathan R",
+    "conference": "IEEE COMSNETS 19th International Conference on COMmunication Systems and NETworks (COMSNETS), Bangalore, India, Jan. 5-9, 2027",
+    "doi": "#",
+    "year": "2027",
+    "domain": ["UAV"],
+    "selective": true   
+    }, 
     {
     "title": "A Dual-Tier Framework for Intrusion Detection and Mitigation in 5G Open-RAN",
     "author": "Gunasekaran Raja, Janani Alagar Ramanujam, Pronoy Kundu, Fowzaan Rasheed, Harun Siljak",
