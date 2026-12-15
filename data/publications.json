@@ -6,6 +6,9 @@
     "conference": "IEEE COMSNETS 19th International Conference on COMmunication Systems and NETworks (COMSNETS), Bangalore, India, Jan. 5-9, 2027",
     "doi": "#",
     "year": "2027",
+    "month": 1,
+    "day": 5,
+    "type": "conference",
     "domain": ["UAV"],
     "selective": true   
     },    
@@ -15,6 +18,9 @@
     "conference": "IEEE COMSNETS 19th International Conference on COMmunication Systems and NETworks (COMSNETS), Bangalore, India, Jan. 5-9, 2027",
     "doi": "#",
     "year": "2027",
+    "month": 1,
+    "day": 5,
+    "type": "conference",
     "domain": ["UAV"],
     "selective": true   
     },
@@ -24,6 +30,9 @@
     "conference": "IEEE COMSNETS 19th International Conference on COMmunication Systems and NETworks (COMSNETS), Bangalore, India, Jan. 5-9, 2027",
     "doi": "#",
     "year": "2027",
+    "month": 1,
+    "day": 5,
+    "type": "conference",
     "domain": ["UAV"],
     "selective": true   
     }, 
@@ -33,6 +42,7 @@
     "conference": "IEEE Open Journal of the Communications Society, DOI: 10.1109/OJCOMS.2026.3729664",
     "doi": "https://doi.org/10.1109/OJCOMS.2026.3729664",
     "year": "2026",
+    "type": "journal",
     "domain": ["UAV"],
     "selective": true   
     },    
@@ -42,6 +52,7 @@
     "conference": "IEEE Transactions on Consumer Electronics, DOI: 10.1109/TCE.2026.3696841",
     "doi": "https://doi.org/10.1109/TCE.2026.3696841",
     "year": "2026",
+    "type": "transaction",
     "domain": ["UAV"],
     "selective": true   
     },  
@@ -52,6 +63,7 @@
     "conference": "IEEE Transactions on Vehicular Technology, DOI: 10.1109/TVT.2026.3687762",
     "doi": "https://doi.org/10.1109/TVT.2026.3687762",
     "year": "2026",
+    "type": "transaction",
     "domain": ["UAV"],
     "selective": true   
     },  
@@ -61,6 +73,9 @@
     "conference": "IEEE GLOBECOM 2026 Global Communications Conference, Macau, China, Dec. 7-11, 2026",
     "doi": "#",
     "year": "2026",
+    "month": 12,
+    "day": 7,
+    "type": "conference",
     "domain": ["UAV"],
     "selective": true   
     }, 
@@ -70,6 +85,9 @@
     "conference": "IEEE ICC 2026 International Conference on Communications, Glasgow, UK, May 24-28, 2026",
     "doi": "#",
     "year": "2026",
+    "month": 5,
+    "day": 24,
+    "type": "conference",
     "domain": ["Networks"],
     "selective": true   
     },  
@@ -79,6 +97,9 @@
     "conference": "IEEE ICC 2026 International Conference on Communications, Glasgow, UK, May 24-28, 2026",
     "doi": "#",
     "year": "2026",
+    "month": 5,
+    "day": 24,
+    "type": "conference",
     "domain": ["UAV"],
     "selective": true   
     },  
@@ -88,6 +109,9 @@
     "conference": "IEEE CCNC 2026,  Consumer Communications and Networking Conference, Las Vegas, USA, January 9-12, 2026.",
     "doi": "https://doi.org/10.1109/CCNC65079.2026.11366373",
     "year": "2026",
+    "month": 1,
+    "day": 9,
+    "type": "conference",
     "domain": ["Networks"],
     "selective": true   
     },
@@ -97,15 +121,21 @@
     "conference": "IEEE LCN 2026 The 51st International Conference on Local Computer Networks, Coimbra, Portugal, Oct 7-9, 2026",
     "doi": "#",
     "year": "2026",
+    "month": 10,
+    "day": 7,
+    "type": "conference",
     "domain": ["UAV"],
     "selective": true   
     },  
     {
     "title": "Securing East-West Traffic in 5G Core with Hybrid Post-Quantum Cryptography over TLS 1.3",
-    "author": "Gunasekaran Raja, Pooja Vetriselvan, Suganthi Mani, Janani Alagar Ramanujam, Keethi Parthipan, Paventhan Arumugam",
+    "author": "Gunasekaran Raja, Pooja Vetriselvan, Suganthi Mani, Janani Alagar Ramanujam, Keerthi Parthipan, Paventhan Arumugam",
     "conference": "IEEE APANConf 2026, International Conference on Advanced Network Technologies and Applications, Auckland, New Zealand, Aug 10-14, 2026",
     "doi": "#",
     "year": "2026",
+    "month": 8,
+    "day": 10,
+    "type": "conference",
     "domain": ["UAV"],
     "selective": true   
     },
@@ -115,6 +145,7 @@
     "conference": "IEEE Open Journal of the Communications Society, DOI 10.1109/OJCOMS.2025.3643607.",
     "doi": "https://doi.org/10.1109/OJCOMS.2025.3643607",
     "year": "2025",
+    "type": "journal",
     "domain": ["Quantum","AV"],
     "selective": true   
     },  
@@ -124,6 +155,7 @@
     "conference": "IEEE Internet of Things Journal, DOI: 10.1109/JIOT.2025.3644155",
     "doi": "https://doi.org/10.1109/JIOT.2025.3644155",
     "year": "2025",
+    "type": "journal",
     "domain": ["UAV"],
     "selective": true   
     },
@@ -134,6 +166,8 @@
     "conference": " IEEE Internet of Things Journal, vol. 12, issue 21, pp. 44282-44289, Nov. 2025.",
     "doi": "https://doi.org/10.1109/JIOT.2025.3599991",
     "year": "2025",
+    "month": 11,
+    "type": "journal",
     "domain": ["UAV"],
     "selective": true   
     },
@@ -144,6 +178,8 @@
     "conference": " IEEE Transactions on Vehicular Technology, vol. 74, issue 10, pp. 15429-15440, Oct. 2025.",
     "doi": "https://doi.org/10.1109/TVT.2025.3573898",
     "year": "2025",
+    "month": 10,
+    "type": "transaction",
     "domain": ["UAV"],
     "selective": true   
     },
@@ -154,6 +190,8 @@
     "conference": "IEEE Transactions on Vehicular Technology, ​​vol. 74, issue 10, pp. 15120-15131, Oct. 2025.",
     "doi": "https://doi.org/10.1109/TVT.2025.3569660",
     "year": "2025",
+    "month": 10,
+    "type": "transaction",
     "domain": ["AV"],
     "selective": true   
     },
@@ -164,6 +202,8 @@
     "conference": "IEEE Internet of Things Journal, vol.12,no.6,pp.6563-6572,15 Mar 2025.",
     "doi": "https://doi.org/10.1109/JIOT.2024.3491973",
     "year": "2025",
+    "month": 3,
+    "type": "journal",
     "domain": ["AV"],
     "selective": true   
     },
@@ -174,6 +214,7 @@
     "conference": "IEEE Internet of Things Journal, DOI 10.1109/JIOT.2025.3545424",
     "doi": "https://doi.org/10.1109/JIOT.2025.3545424",
     "year": "2025",
+    "type": "journal",
     "domain": ["AV"],
     "selective": true   
     },
@@ -184,6 +225,8 @@
         "conference": "IEEE Transactions on Vehicular Technology, vol. 74, issue 2, pp. 2057-2066, Feb. 2025.",
         "doi": "https://doi.org/10.1109/TVT.2024.3390226",
         "year": "2025",
+        "month": 2,
+        "type": "transaction",
         "domain": ["UAV"],
         "selective": true
     },    
@@ -194,6 +237,9 @@
     "conference": " IEEE GLOBECOM 2025 Global Communications Conference, Taipei, Taiwan, December 8-12,  2025.",
     "doi": "https://doi.org/10.1109/GLOBECOM59602.2025.11432630",
     "year": "2025",
+    "month": 12,
+    "day": 8,
+    "type": "conference",
     "domain": ["MIoT"],
     "selective": true   
     },
@@ -203,6 +249,9 @@
     "conference": " IEEE GLOBECOM 2025 Global Communications Conference, Taipei, Taiwan, December 8-12,  2025.",
     "doi": "https://doi.org/10.1109/GLOBECOM59602.2025.11431673",
     "year": "2025",
+    "month": 12,
+    "day": 8,
+    "type": "conference",
     "domain": ["Quantum", "AV"],
     "selective": true   
     },
@@ -213,6 +262,9 @@
     "conference": " IEEE PKIA 2025 International Conference on Public Key Infrastructure and its Applications,  Bangalore, India, September 5-6, 2025.",
     "doi": "https://doi.org/10.1109/PKIA67529.2025.11347257",
     "year": "2025",
+    "month": 9,
+    "day": 5,
+    "type": "conference",
     "domain": ["Quantum","Networks"],
     "selective": true   
     },
@@ -222,6 +274,9 @@
     "conference": "IEEE ICC 2024 International Conference on Communications, Montreal, Canada,  June 8-12, 2025.",
     "doi": "https://doi.org/10.1109/ICC52391.2025.11161397",
     "year": "2025",
+    "month": 6,
+    "day": 8,
+    "type": "conference",
     "domain": ["Networks"],
     "selective": true   
     },
@@ -231,6 +286,7 @@
     "conference": "IEEE Internet of Things Journal, DOI: 10.1109/JIOT.2024.3491973",
     "doi": "https://ieeexplore.ieee.org/abstract/document/10742631",
     "year": "2024",
+    "type": "journal",
     "domain": ["AV"],
     "selective": true   
     }, 
@@ -240,6 +296,7 @@
     "conference": "IEEE ACCESS, DOI: 10.1109/ACCESS.2024.3487195",
     "doi": "https://ieeexplore.ieee.org/abstract/document/10737074",
     "year": "2024",
+    "type": "journal",
     "domain": ["AV"],
     "selective": true   
     }, 
@@ -250,6 +307,8 @@
         "conference": "IEEE Transactions on Consumer Electronics, vol.70, no.3, pp.6216-6223, Aug 2024., DOI: 10.1109/TCE.2024.3437419",
         "doi": "https://ieeexplore.ieee.org/document/10623540",
         "year": "2024",
+        "month": 8,
+        "type": "transaction",
         "domain": ["AV"],
         "selective": true
     },    
@@ -259,6 +318,7 @@
         "conference": "IEEE ACCESS, vol. 12, pp. 34489-34504",
         "doi": "https://ieeexplore.ieee.org/document/10433492",
         "year": "2024",
+        "type": "journal",
         "domain": ["AV"],
         "selective": true
     },   
@@ -268,6 +328,7 @@
         "conference": "IEEE Journal of Biomedical and Health Informatics, DOI: 10.1109/JBHI.2024.3365176",
         "doi": "https://ieeexplore.ieee.org/document/10433650",
         "year": "2024",
+        "type": "journal",
         "domain": ["MIoT"],
         "selective": true
     },   
@@ -286,6 +347,9 @@
         "conference": "IEEE ICDM 2024 International Conference on Data Mining, Abu Dhabi, UAE, December 9-12, 2024.",
         "doi": "#",
         "year": "2024",
+        "month": 12,
+        "day": 9,
+        "type": "conference",
         "domain": ["MIoT"],
         "selective": true   
     }, 
@@ -295,6 +359,9 @@
         "conference": "IEEE GLOBECOM 2024 Global Communications Conference Workshop, Cape Town, South Africa, December 8-12, 2024, DOI: 10.1109/GCWkshp64532.2024.11100456",
         "doi": "#",
         "year": "2024",
+        "month": 12,
+        "day": 8,
+        "type": "conference",
         "domain": ["Networks"],
         "selective": true   
     }, 
@@ -304,6 +371,9 @@
         "conference": "IEEE FNWF 2024 Future Networks World Forum, Dubai, UAE,  October 15-17, 2024.",
         "doi": "#",
         "year": "2024",
+        "month": 10,
+        "day": 15,
+        "type": "conference",
         "domain": ["AV"],
         "selective": true
     },        
@@ -313,6 +383,9 @@
         "conference": "IEEE: VTC 2024-Spring 99th Vehicular Technology Conference, Singapore, June 24-27.",
         "doi": "https://ieeexplore.ieee.org/document/10683061",
         "year": "2024",
+        "month": 6,
+        "day": 24,
+        "type": "conference",
         "domain": ["AV"],
         "selective": true
     }, 
@@ -322,6 +395,9 @@
         "conference": "IEEE: VTC 2024-Spring 99th Vehicular Technology Conference, Singapore, June 24-27.",
         "doi": "https://ieeexplore.ieee.org/document/10683431",
         "year": "2024",
+        "month": 6,
+        "day": 24,
+        "type": "conference",
         "domain": ["AV"],
         "selective": true
     },         
@@ -332,6 +408,9 @@
         "conference": "IEEE ICC 2024 International Conference on Communications, Denver, USA, June 9-13.",
         "doi": "#",
         "year": "2024",
+        "month": 6,
+        "day": 9,
+        "type": "conference",
         "domain": ["UAV"],
         "selective": true
     },  
@@ -341,6 +420,9 @@
         "conference": "IEEE INFOCOM 2024 International Conference on Computer Communications -Workshop, Vancouver, Canada 20-23 May 2024",
         "doi": "#",
         "year": "2024",
+        "month": 5,
+        "day": 20,
+        "type": "conference",
         "domain": ["UAV"],
         "selective": true
     },
@@ -350,6 +432,8 @@
         "conference": "IEEE Transactions on Vehicular Technology,  Vol. 73, no. 7, pp. 9296-9305, Jul. 2024",
         "doi": "https://ieeexplore.ieee.org/document/10380459",
         "year": "2023",
+        "month": 7,
+        "type": "transaction",
         "domain": ["UAV"],
         "selective": true
     },  
@@ -359,6 +443,7 @@
         "conference": "IEEE Transactions on Vehicular Technology, DOI:10.1109/TVT.2023.3334257",
         "doi": "https://ieeexplore.ieee.org/document/10323101",
         "year": "2023",
+        "type": "transaction",
         "domain": ["AV"],
         "selective": true
     },
@@ -368,6 +453,7 @@
         "conference": "IEEE Transactions on Consumer Electronics, DOI: 10.1109/TCE.2023.3320282.",
         "doi": "https://ieeexplore.ieee.org/document/10266719",
         "year": "2023",
+        "type": "transaction",
         "domain": ["AV"],
         "selective": true
     },
@@ -377,6 +463,8 @@
         "conference": "IEEE Transactions on Intelligent Transportation Systems, vol. 24, no. 12, pp. 15866-15875, Dec. 2023.",
         "doi": "https://ieeexplore.ieee.org/document/10144487",
         "year": "2023",
+        "month": 12,
+        "type": "transaction",
         "domain": ["AV"],
         "selective": true
     },
@@ -386,6 +474,7 @@
         "conference": "IEEE Transactions on Intelligent Transportation Systems, doi: 10.1109/TITS.2022.3197446.",
         "doi": "https://ieeexplore.ieee.org/document/9863890",
         "year": "2023",
+        "type": "transaction",
         "domain": ["AV"],
         "selective": true
     },
@@ -395,6 +484,7 @@
         "conference": "IEEE Internet of Things Journal, doi: 10.1109/JIOT.2023.3244854.",
         "doi": "https://ieeexplore.ieee.org/abstract/document/10044202",
         "year": "2023",
+        "type": "journal",
         "domain": ["AV"],
         "selective": true
     },
@@ -440,6 +530,9 @@
         "conference": "IEEE GLOBECOM 2023 - Global Communications Conference, Kuala Lumpur, Malaysia, Dec. 4-8, 2023.",
         "doi": "https://ieeexplore.ieee.org/document/10436836",
         "year": "2023",
+        "month": 12,
+        "day": 4,
+        "type": "conference",
         "domain": ["UAV"],
         "selective": true
     },   
@@ -449,6 +542,9 @@
         "conference": "IEEE GLOBECOM 2023 - Global Communications Conference, Kuala Lumpur, Malaysia, Dec. 4-8, 2023.",
         "doi": "https://ieeexplore.ieee.org/document/10437160",
         "year": "2023",
+        "month": 12,
+        "day": 4,
+        "type": "conference",
         "domain": ["UAV"],
         "selective": true
     },
@@ -458,6 +554,7 @@
         "conference": "IEEE Transactions on Industrial Informatics, vol. 19, no. 8, pp. 9165 - 9172.",
         "doi": "https://ieeexplore.ieee.org/abstract/document/9969936",
         "year": "2022",
+        "type": "transaction",
         "domain": ["Networks"],
         "selective": false
     },
@@ -467,6 +564,7 @@
         "conference": "IEEE Transactions on Vehicular Technology, vol. 71, no. 5, pp. 4632-4641.",
         "doi": "https://ieeexplore.ieee.org/abstract/document/9645064",
         "year": "2022",
+        "type": "transaction",
         "domain": ["Networks"],
         "selective": false
     },
@@ -476,6 +574,7 @@
         "conference": " IEEE Transactions on Intelligent Transportation Systems, vol. 24, no. 7, pp. 7506 - 7515.",
         "doi": "https://ieeexplore.ieee.org/abstract/document/9997234",
         "year": "2022",
+        "type": "transaction",
         "domain": ["Drones"],
         "selective": false
     },
@@ -485,6 +584,7 @@
         "conference": "IEEE Transactions on Network Science and Engineering, vol. 9, no. 5, pp. 3234-3243.",
         "doi": "https://ieeexplore.ieee.org/abstract/document/9511234",
         "year": "2022",
+        "type": "transaction",
         "domain": ["Networks"],
         "selective": false
     },
@@ -494,6 +594,7 @@
         "conference": "IEEE Transactions on Vehicular Technology, doi: 10.1109/TVT.2022.3213567.",
         "doi": "https://ieeexplore.ieee.org/abstract/document/9916071",
         "year": "2022",
+        "type": "transaction",
         "domain": ["UAV"],
         "selective": true
     },
@@ -504,6 +605,7 @@
         "conference": "IEEE Transactions on Network Science and Engineering, doi: 10.1109/TNSE.2022.3188304.",
         "doi": "https://ieeexplore.ieee.org/abstract/document/9815151",
         "year": "2022",
+        "type": "transaction",
         "domain": ["AV"],
         "selective": true
     },
@@ -513,6 +615,7 @@
         "conference": "IEEE Transactions on Green Communications and Networking, vol. 6, no. 3, pp. 1368-1376.",
         "doi": "https://ieeexplore.ieee.org/abstract/document/9745588",
         "year": "2022",
+        "type": "transaction",
         "domain": ["AV"],
         "selective": true
     },
@@ -522,6 +625,7 @@
         "conference": "IEEE Transactions on Intelligent Transportation Systems, vol. 23, no. 7, pp. 9630-9639.",
         "doi": "https://ieeexplore.ieee.org/abstract/document/9765784",
         "year": "2022",
+        "type": "transaction",
         "domain": ["AV"],
         "selective": true
     },
@@ -531,6 +635,7 @@
         "conference": "IEEE Transactions on Intelligent Transportation Systems, doi: 10.1109/TITS.2022.3161589.",
         "doi": "https://ieeexplore.ieee.org/abstract/document/9756838",
         "year": "2022",
+        "type": "transaction",
         "domain": ["AV"],
         "selective": true
     },
@@ -540,6 +645,7 @@
         "conference": "IEEE Transactions on Vehicular Technology, vol. 71, no. 8, pp. 8853-8863.",
         "doi": "https://ieeexplore.ieee.org/abstract/document/9773976",
         "year": "2022",
+        "type": "transaction",
         "domain": ["AV"],
         "selective": false
     },
@@ -549,6 +655,7 @@
         "conference": "IEEE Transactions on Vehicular Technology, vol. 71, no. 1, pp. 112-122.",
         "doi": "https://ieeexplore.ieee.org/abstract/document/9612041",
         "year": "2022",
+        "type": "transaction",
         "domain": ["AV"],
         "selective": true
     },
@@ -558,6 +665,7 @@
         "conference": "IEEE Transactions on Industrial Informatics, vol. 18, no. 5, pp. 3510-3518.",
         "doi": "https://ieeexplore.ieee.org/abstract/document/9540253",
         "year": "2022",
+        "type": "transaction",
         "domain": ["AV"],
         "selective": true
     },
@@ -586,6 +694,7 @@
         "conference": "IEEE ICC International Conference on Communications, Seoul, South Korea, doi: 10.1109/ICC45855.2022.9838856.",
         "doi": "https://ieeexplore.ieee.org/abstract/document/9838856",
         "year": "2022",
+        "type": "conference",
         "domain": ["Networks"],
         "selective": true
     },
@@ -595,6 +704,7 @@
         "conference": "IEEE Transactions on Industrial Informatics, vol. 17, no. 8, pp. 5730-5737.",
         "doi": "https://ieeexplore.ieee.org/abstract/document/9151385",
         "year": "2021",
+        "type": "transaction",
         "domain": ["AV"],
         "selective": false
     },
@@ -604,6 +714,7 @@
         "conference": "IEEE Transactions on Vehicular Technology, vol. 71, no. 5, pp. 4632-4641.",
         "doi": "https://ieeexplore.ieee.org/abstract/document/9645064",
         "year": "2021",
+        "type": "transaction",
         "domain": ["AV"],
         "selective": true
     },
@@ -613,6 +724,7 @@
         "conference": "IEEE Transactions on Vehicular Technology, vol. 70, no. 12, pp. 13340-13350.",
         "doi": "https://ieeexplore.ieee.org/abstract/document/9585638",
         "year": "2021",
+        "type": "transaction",
         "domain": ["AV"],
         "selective": true
     },
@@ -622,6 +734,7 @@
         "conference": "IEEE Transactions on Network Science and Engineering, vol. 9, no. 5, pp. 3234-3243.",
         "doi": "https://ieeexplore.ieee.org/abstract/document/9511234",
         "year": "2021",
+        "type": "transaction",
         "domain": ["AV"],
         "selective": true
     },
@@ -631,6 +744,7 @@
         "conference": "IEEE Transactions on Intelligent Transportation Systems, vol. 22, no. 7, pp. 4385-4393.",
         "doi": "https://ieeexplore.ieee.org/abstract/document/9269477",
         "year": "2021",
+        "type": "transaction",
         "domain": ["AV"],
         "selective": false
     },
@@ -640,6 +754,7 @@
         "conference": "IEEE Transactions on Vehicular Technology, vol. 70, no. 7, pp. 7050-7058.",
         "doi": "https://ieeexplore.ieee.org/abstract/document/9437802",
         "year": "2021",
+        "type": "transaction",
         "domain": ["UAV"],
         "selective": true
     },
@@ -649,6 +764,7 @@
         "conference": "IEEE Transactions on Vehicular Technology, vol. 70, no. 5, pp. 4984-4992.",
         "doi": "https://ieeexplore.ieee.org/abstract/document/9403984",
         "year": "2021",
+        "type": "transaction",
         "domain": ["UAV"],
         "selective": true
     },
@@ -658,6 +774,7 @@
         "conference": "IEEE Internet of Things Journal, vol. 8, no. 18, pp. 13950-13957.",
         "doi": "https://ieeexplore.ieee.org/abstract/document/9390178",
         "year": "2021",
+        "type": "journal",
         "domain": ["AV"],
         "selective": true
     },
@@ -686,6 +803,7 @@
         "conference": "IEEE ICC 2021 International Conference on Communications - Workshop, Montreal, pp. 1-6, doi: 10.1109/ICCWorkshops50388.2021.9473647.",
         "doi": "https://ieeexplore.ieee.org/abstract/document/9473647",
         "year": "2021",
+        "type": "conference",
         "domain": ["AV"],
         "selective": true
     },
@@ -695,6 +813,7 @@
         "conference": "IEEE VTC 2021 93rd  Vehicular Technology Conference - Workshop, Helsinki, Finland, pp. 1-5, doi: 10.1109/VTC2021-Spring51267.2021.9448937.",
         "doi": "https://ieeexplore.ieee.org/abstract/document/9448937",
         "year": "2021",
+        "type": "conference",
         "domain": ["UAV"],
         "selective": true
     },
@@ -704,6 +823,7 @@
         "conference": "IEEE INFOCOM 2021 International Conference on Computer Communications - Workshop, pp. 1-6, doi: 10.1109/INFOCOMWKSHPS51825.2021.9484598.",
         "doi": "https://ieeexplore.ieee.org/abstract/document/9484598",
         "year": "2021",
+        "type": "conference",
         "domain": ["Networks"],
         "selective": true
     },
@@ -713,6 +833,7 @@
         "conference": "ACM MobiCom 2021 International Conference on Mobile Computing and Networking- Workshop, New Orleans, USA, doi: 10.1145/3477084.3484952.",
         "doi":"https://dl.acm.org/doi/abs/10.1145/3477084.3484952",
         "year": "2021",
+        "type": "conference",
         "domain": ["AV"],
         "selective": true
     },
@@ -722,6 +843,7 @@
         "conference": "IEEE Transactions on Intelligent Transportation Systems, vol. 22, no. 7, pp. 4385-4393.",
         "doi": "https://ieeexplore.ieee.org/abstract/document/9269477",
         "year": "2020",
+        "type": "transaction",
         "domain": ["AV"],
         "selective": true
     },
@@ -732,6 +854,7 @@
         "conference": "IEEE Internet of Things Journal, vol. 7, no. 5, pp. 3747-3758.",
         "doi": "https://ieeexplore.ieee.org/document/9001008",
         "year": "2020",
+        "type": "journal",
         "domain": ["AV"],
         "selective": true
     },
@@ -741,6 +864,7 @@
         "conference": "IEEE Transactions on Cognitive Communications and Networking, doi: 10.1109/TCCN.2020.2970697.",
         "doi": "https://ieeexplore.ieee.org/document/8977557",
         "year": "2020",
+        "type": "transaction",
         "domain": ["Networks"],
         "selective": true
     },
@@ -750,6 +874,7 @@
         "conference":  "IEEE Transactions on Network Science and Engineering, vol. 7, issue 1, pp. 328-342.",
         "doi": "https://ieeexplore.ieee.org/document/8502867",
         "year": "2020",
+        "type": "transaction",
         "domain": ["Networks"],
         "selective": true
     },
@@ -759,6 +884,7 @@
         "conference": "IEEE Transactions on Industrial Informatics, vol. 16, no. 1, pp. 681-690.",
         "doi": "https://ieeexplore.ieee.org/document/8882310",
         "year": "2020",
+        "type": "transaction",
         "domain": ["Quantum","Networks"],
         "selective": true
     },
@@ -768,6 +894,7 @@
         "conference": "IEEE GLOBECOM 2020 - Global Communications Conference, Taipei, Taiwan, pp. 1-6, doi: 10.1109/GLOBECOM42002.2020.9322085.",
         "doi": "https://ieeexplore.ieee.org/abstract/document/9322085",
         "year": "2020",
+        "type": "conference",
         "domain": ["UAV"],
         "selective": true
     },
@@ -777,6 +904,7 @@
         "conference": "IEEE GLOBECOM Global Communications Conference-Workshops, Taipei, Taiwan, 2020, pp. 1-6, doi: 10.1109/GCWkshps50303.2020.9367472.",
         "doi": "https://ieeexplore.ieee.org/abstract/document/9367472",
         "year": "2020",
+        "type": "conference",
         "domain": ["UAV"],
         "selective": true
     },
@@ -786,15 +914,19 @@
         "conference": "IEEE GLOBECOM Global Communications Conference- Workshops, Taipei, Taiwan,  pp. 1-6, doi: 10.1109/GCWkshps50303.2020.9367501.",
         "doi": "https://ieeexplore.ieee.org/abstract/document/9367501",
         "year": "2020",
+        "type": "conference",
         "domain": ["UAV"],
         "selective": true
     },
     {
         "title": "AI-Powered Blockchain - A Decentralized Secure Multiparty Computation Protocol for IoV",
         "author": "Gunasekaran Raja, Yelisetty Manaswini, Gaayathri Devi Vivekanandan, Harish Sampath, Kapal Dev, Ali Kashif Bashir",
-        "conference": "EEE INFOCOM 2020, International Conference on Computer Communications -Workshop Toronto, Canada, Jul. 6-9, pp. 865-870.",
+        "conference": "IEEE INFOCOM 2020, International Conference on Computer Communications -Workshop Toronto, Canada, Jul. 6-9, pp. 865-870.",
         "doi": "https://ieeexplore.ieee.org/abstract/document/9162866",
         "year": "2020",
+        "month": 7,
+        "day": 6,
+        "type": "conference",
         "domain": ["AV"],
         "selective": true
     },
@@ -804,6 +936,9 @@
         "conference": "IEEE INFOCOM 2020, International Conference on Computer Communications -Workshop Toronto, Canada, Jul. 6-9, pp. 1093-1098.",
         "doi": "https://ieeexplore.ieee.org/abstract/document/9162888",
         "year": "2020",
+        "month": 7,
+        "day": 6,
+        "type": "conference",
         "domain": ["AV"],
         "selective": true
     },
@@ -814,6 +949,7 @@
         "conference": "WILEY - Transactions on Emerging Telecommunications Technologies, doi:  doi.org/10.1002/ett.3627.",
         "doi": "https://onlinelibrary.wiley.com/doi/abs/10.1002/ett.3627",
         "year": "2019",
+        "type": "transaction",
         "domain": ["Networks"],
         "selective": true
     },
@@ -850,6 +986,7 @@
         "conference": "roc. 11th IEEE International Conference on Advanced Computing (ICoAC)",
         "doi": "https://doi.org/10.1109/ICoAC48765.2019.246840",
         "year": "2019",
+        "type": "conference",
         "domain": ["Networks"],
         "selective": false
     },
@@ -859,6 +996,7 @@
         "conference": "IEEE 10th Annual Ubiquitous Computing, Electronics & Mobile Communication Conference (UEMCON), pp. 1074-1080.",
         "doi": "https://doi.org/10.1109/UEMCON47517.2019.8993110",
         "year": "2019",
+        "type": "conference",
         "domain": ["Networks"],
         "selective": false
     },
@@ -868,6 +1006,7 @@
         "conference": "Proc. 11th IEEE International Conference on Advanced Computing (ICoAC)",
         "doi": "https://doi.org/10.1109/UEMCON47517.2019.8993110",
         "year": "2019",
+        "type": "conference",
         "domain": ["Networks"],
         "selective": false
     },
@@ -877,6 +1016,7 @@
         "conference": "Proc. 11th IEEE International Conference on Advanced Computing (ICoAC)",
         "doi":  "https://doi.org/10.1109/ICoAC48765.2019.246841",
         "year": "2019",
+        "type": "conference",
         "domain": [ "AV"],
         "selective": false
     },
@@ -886,6 +1026,7 @@
         "conference": "Proc. 11th IEEE International Conference on Advanced Computing (ICoAC)",
         "doi": "https://doi.org/10.1109/ICoAC48765.2019.246845",
         "year": "2019",
+        "type": "conference",
         "domain": [ "Networks"],
         "selective": false
     },
@@ -895,6 +1036,7 @@
         "conference": "IEEE 10th Annual Ubiquitous Computing, Electronics & Mobile Communication Conference (UEMCON), pp. 1089-1095.",
         "doi": "https://doi.org/10.1109/UEMCON47517.2019.8992966",
         "year": "2019",
+        "type": "conference",
         "domain": ["UAV"],
         "selective": false
     },
@@ -904,6 +1046,7 @@
         "conference": "IEEE 10th Annual Ubiquitous Computing, Electronics & Mobile Communication Conference (UEMCON), New York, USA, pp. 0673-0678.",
         "doi": "https://doi.org/10.1109/UEMCON47517.2019.8992992",
         "year": "2019",
+        "type": "conference",
         "domain": ["Networks"],
         "selective": false
     },
@@ -913,6 +1056,7 @@
         "conference": "Proc. IEEE 4th International Conference on Computer and Communication Systems (ICCCS), Singapore, pp. 527-532.",
         "doi": "https://doi.org/10.1109/CCOMS.2019.8821712",
         "year": "2019",
+        "type": "conference",
         "domain": ["Networks"],
         "selective": false
     },
@@ -922,6 +1066,7 @@
         "conference": "IEEE Transactions on Industrial Informatics, vol. 14, no. 6, pp. 2677-2689.",
         "doi": "https://ieeexplore.ieee.org/document/8319431",
         "year": "2018",
+        "type": "transaction",
         "domain": ["Networks"],
         "selective": true
     },
@@ -940,6 +1085,7 @@
         "conference": "Proc. 10th IEEE International Conference on Advanced Computing (ICoAC), Chennai, pp. 328-332.",
         "doi": "https://doi.org/10.1109/ICoAC44903.2018.8939074",
         "year": "2018",
+        "type": "conference",
         "domain": ["Networks"],
         "selective": false
     },
@@ -949,6 +1095,7 @@
         "conference": "Proc. 10th IEEE International Conference on Advanced Computing (ICoAC), Chennai, pp. 172-174.",
         "doi": "https://doi.org/10.1109/ICoAC44903.2018.8939078",
         "year": "2018",
+        "type": "conference",
         "domain": ["Networks"],
         "selective": false
     },
@@ -958,6 +1105,7 @@
         "conference": "Proc. 10th IEEE International Conference on Advanced Computing (ICoAC), Chennai, pp. 146-152.",
         "doi": "https://doi.org/10.1109/ICoAC44903.2018.8939091",
         "year": "2018",
+        "type": "conference",
         "domain": ["Networks"],
         "selective": false
     },
@@ -1024,6 +1172,7 @@
         "conference": "Proc. 9th IEEE International Conference on Advanced Computing (ICoAC), Chennai, pp. 301-307.",
         "doi": "https://doi.org/10.1109/ICoAC.2017.8441370",
         "year": "2017",
+        "type": "conference",
         "domain": ["Networks"],
         "selective": false
     },
@@ -1033,6 +1182,7 @@
         "conference": "Proc. 14th IEEE International Conference on Advanced and Trusted Computing (ATC), San Francisco, USA, pp. 1502-1508.",
         "doi": "https://ieeexplore.ieee.org/abstract/document/8397620",
         "year": "2017",
+        "type": "conference",
         "domain": ["Networks"],
         "selective": false
     },
@@ -1042,6 +1192,7 @@
         "conference": "Proc. IEEE International Conference on Telecommunication, Power Analysis and Computing Techniques (ICTPACT)",
         "doi": "http://dx.doi.org/10.1109/UIC-ATC.2017.8397620",
         "year": "2017",
+        "type": "conference",
         "domain": ["Networks"],
         "selective": false
     },
@@ -1051,6 +1202,7 @@
         "conference": "Proc. SAIRAP International Conference on Internet of Things IoT (ICIOT), pp. 45-50.",
         "doi": "https://doi.org/10.1109/ICoAC.2017.8441370",
         "year": "2017",
+        "type": "conference",
         "domain": ["Networks"],
         "selective": false
     },
@@ -1060,6 +1212,7 @@
         "conference": "International Journal of Electronics and Communication Engineering, vol. 10, no. 6, pp. 898-903.",
         "doi": "https://www.researchgate.net/profile/Rajakumar-Arul/publication/303883066_Network_Coding_with_Buffer_Scheme_in_Multicast_for_Broadband_Wireless_Network/links/575e4cb808aed8846216737f/Network-Coding-with-Buffer-Scheme-in-Multicast-for-Broadband-Wireless-Network.pdf",
         "year": "2016",
+        "type": "journal",
         "domain": ["Networks"],
         "selective": false
     },
@@ -1078,6 +1231,7 @@
         "conference": "Springer CSI Transactions on ICT, vol. 4, issue. 2, pp. 157-163.",
         "doi": "https://link.springer.com/article/10.1007/s40012-016-0110-3",
         "year": "2016",
+        "type": "transaction",
         "domain": ["Networks"],
         "selective": true
     },
@@ -1114,6 +1268,7 @@
         "conference": "International Journal of Computer, Electrical, Automation, Control and Information Engineering, vol. 10, no. 6, pp. 876-885, 2016.",
         "doi": "https://publications.waset.org/10004514/cooperative-cross-layer-topology-for-concurrent-transmission-scheduling-scheme-in-broadband-wireless-networks",
         "year": "2016",
+        "type": "journal",
         "domain": ["Networks"],
         "selective": false
     },
@@ -1123,6 +1278,7 @@
         "conference": "Proc. International Conference on Innovations in Engineering and Technology (ICET), Singapore, pp. 57-65.",
         "doi": "http://dx.doi.org/10.1109/UIC-ATC.2017.8397620",
         "year": "2016",
+        "type": "conference",
         "domain": ["Networks"],
         "selective": false
     },
@@ -1133,6 +1289,7 @@
         "conference": "Proc. International Conference on Innovations in Engineering and Technology (ICET), Singapore, pp. 19-27.",
         "doi": "http://dx.doi.org/10.1109/UIC-ATC.2017.8397620",
         "year": "2016",
+        "type": "conference",
         "domain": ["Networks"],
         "selective": false
     },
@@ -1142,6 +1299,7 @@
         "conference": "Proc. International Conference on Innovations in Engineering and Technology (ICET), Singapore, pp. 66-74.",
         "doi": "https://www.researchgate.net/publication/306399437_BAY-_RACE_Bayesian-Resource_Allocation_Conditional_Entities_algorithm_under_uncertainty_in_distributed_WMN",
         "year": "2016",
+        "type": "conference",
         "domain": ["Networks"],
         "selective": false
     },
@@ -1151,6 +1309,7 @@
         "conference": "Proc. International Conference on Innovations in Engineering and Technology (ICET), Singapore, pp. 75-82.",
         "doi": "https://link.springer.com/article/10.1007/s11390-009-9238-z",
         "year": "2016",
+        "type": "conference",
         "domain": ["Networks"],
         "selective": false
     },
@@ -1178,6 +1337,7 @@
         "conference": "International Journal of Advanced Computational Engineering and Networking, vol. 2, no. 3, pp. 214-219.",
         "doi": "http://dx.doi.org/10.12720/lnit.2.3.214-219",
         "year": "2014",
+        "type": "journal",
         "domain": ["Networks"],
         "selective": false
     },
@@ -1187,6 +1347,7 @@
         "conference": "International Journal of Advanced Computational Engineering and Networking, vol. 2, issue 7, pp. 104-109.",
         "doi": "http://dx.doi.org/10.12720/lnit.2.3.214-219",
         "year": "2014",
+        "type": "journal",
         "domain": ["Networks"],
         "selective": false
     },
@@ -1205,6 +1366,7 @@
         "conference": "International Journal of Advanced Computational Engineering and Networking, vol. 2, issue 7, pp. 97-103.",
         "doi": "https://www.iraj.in/journal/journal_file/journal_pdf/3-68-140421904097-103.pdf",
         "year": "2014",
+        "type": "journal",
         "domain": ["Networks"],
         "selective": false
     },
@@ -1214,6 +1376,7 @@
         "conference": "International Journal of Computer and Communication Engineering (IJCCE), vol. 2, no. 4, pp. 413-416.",
         "doi": "https://www.researchgate.net/profile/Ramkumar-Jayaraman/publication/269817464_A_New_Path_Loss_Model_for_LTE_Network_to_Address_Propagation_Delay/links/584da81208ae4bc899330c49/A-New-Path-Loss-Model-for-LTE-Network-to-Address-Propagation-Delay.pdf",
         "year": "2013",
+        "type": "journal",
         "domain": ["Networks"],
         "selective": false
     },
@@ -1224,6 +1387,7 @@
         "conference": "International Journal of Communication, Computation and Innovation, vol. 3, issue 2, pp. 202-206.",
         "doi": "10.7763/IJCCE.2013.V2.216",
         "year": "2012",
+        "type": "journal",
         "domain": ["Networks"],
         "selective": false
     },
@@ -1233,6 +1397,7 @@
         "conference": "Proc. IEEE International Conference on Recent Trends in Information Technology, Chennai,  pp. 274-278.",
         "doi": "https://ieeexplore.ieee.org/document/6206817",
         "year": "2012",
+        "type": "conference",
         "domain": ["Networks"],
         "selective": false
     },
@@ -1242,6 +1407,7 @@
         "conference": "Proc. IEEE International Conference on Recent Trends in Information Technology, Chennai, pp. 279-283.",
         "doi": " https://ieeexplore.ieee.org/document/6206825",
         "year": "2012",
+        "type": "conference",
         "domain": ["Networks"],
         "selective": false
     },
@@ -1251,6 +1417,7 @@
         "conference": "Proc. IEEE International Conference on Knowledge Information and Creativity Support Systems (KICSS), Melbourne, Australia, pp. 7-13.",
         "doi": "https://link.springer.com/article/10.1007/s11390-009-9238-z",
         "year": "2012",
+        "type": "conference",
         "domain": ["Networks"],
         "selective": false
     },
@@ -1269,6 +1436,7 @@
         "conference": "International Journal of Communication, Computation and Innovation, vol. 2, issue 2, pp. 147-152.",
         "doi": "https://ieeexplore.ieee.org/abstract/document/5282482",
         "year": "2011",
+        "type": "journal",
         "domain": ["Networks"],
         "selective": false
     },
@@ -1278,6 +1446,7 @@
         "conference": "Proc. International Conference on Wireless Technologies for Humanitarian Relief (ACWR), Coimbatore, India, pp. 433-440.",
         "doi": " https://dl.acm.org/doi/10.1145/2185216.2185322",
         "year": "2011",
+        "type": "conference",
         "domain": ["Networks"],
         "selective": false
     },
@@ -1287,6 +1456,7 @@
         "conference": "International Journal of Computer Theory and Engineering (IJCTE), vol. 2, no. 4, pp. 654-659.",
         "doi": "http://www.ijcte.org/papers/218-H296.pdf",
         "year": "2010",
+        "type": "journal",
         "domain": ["Networks"],
         "selective": false
     },
@@ -1305,6 +1475,7 @@
         "conference": "Proc. International Conference on Innovations in Engineering and Technology (ICET), Singapore, pp. VI105-VI109.",
         "doi": " https://ieeexplore.ieee.org/document/5559848",
         "year": "2010",
+        "type": "conference",
         "domain": ["Networks"],
         "selective": false
     },
@@ -1314,6 +1485,7 @@
         "conference": "Proc. International Conference on Signal Acquisition and Processing (IACSIT), Bangalore, pp.354-357.",
         "doi": " https://ieeexplore.ieee.org/document/5432771",
         "year": "2010",
+        "type": "conference",
         "domain": ["Networks"],
         "selective": false
     },
@@ -1323,6 +1495,7 @@
         "conference": "Proc. International Conference on Informatics, Cybernetics, and Computer Applications",
         "doi": "https://link.springer.com/article/10.1007/s11390-009-9238-z",
         "year": "2010",
+        "type": "conference",
         "domain": ["Networks"],
         "selective": false
     },
@@ -1333,6 +1506,7 @@
         "conference": "Springer Journal of Computer Science and Technology, vol. 24, no. 3, pp. 472-481.",
         "doi": "https://link.springer.com/article/10.1007/s11390-009-9238-z",
         "year": "2009",
+        "type": "journal",
         "domain": ["Networks"],
         "selective": true
     },
@@ -1343,6 +1517,7 @@
         "conference": "Proc. 6th International Conference on Information Technology- New Generations (ITNG), Las Vegas, USA, pp. 640-645.",
         "doi": "https://ieeexplore.ieee.org/document/4808835",
         "year": "2009",
+        "type": "conference",
         "domain": ["Networks"],
         "selective": false
     },
@@ -1352,6 +1527,7 @@
         "conference": " Proc. International Conference on Advances in Computing, Control and Telecommunication Technologies, Trivandrum, pp. 220-226.",
         "doi": "https://ieeexplore.ieee.org/document/5376739",
         "year": "2009",
+        "type": "conference",
         "domain": ["Networks"],
         "selective": false
     },
@@ -1361,6 +1537,7 @@
         "conference": "Proc. First National Conference on Computing Technology",
         "doi": "https://link.springer.com/article/10.1007/s11390-009-9238-z",
         "year": "2009",
+        "type": "conference",
         "domain": ["Networks"],
         "selective": false
     },
@@ -1371,6 +1548,7 @@
         "conference": "Ubiquitous Computing and Communication Journal, vol. 3, no. 5",
         "doi": "https://citeseerx.ist.psu.edu/document?repid=rep1&type=pdf&doi=d493ca50e81222f0973c97a3006698ca1693e023",
         "year": "2008",
+        "type": "journal",
         "domain": ["Networks"],
         "selective": false
     },
@@ -1380,6 +1558,7 @@
         "conference": "i-manager's Journal on Software Engineering, vol. 2, no. 3, pp. 22-30.",
         "doi": "https://www.proquest.com/openview/c94aae8d7be329d06e42648c48f0b0b1",
         "year": "2008",
+        "type": "journal",
         "domain": ["Networks"],
         "selective": false
     },
@@ -1389,6 +1568,7 @@
         "conference": "Journal of Computer Science, vol. 2, issue 6, pp. 833-838.",
         "doi": "10.7763/IJCTE.2010.V2.218",
         "year": "2008",
+        "type": "journal",
         "domain": ["Networks"],
         "selective": false
     },
@@ -1398,6 +1578,7 @@
         "conference": "Proc. IEEE Canadian Conference on Electrical and Computer Engineering (CCECE), Ontario, Canada, pp. 1955-1958.",
         "doi": "https://ieeexplore.ieee.org/document/4564885",
         "year": "2008",
+        "type": "conference",
         "domain": ["Networks"],
         "selective": false
     },
@@ -1407,6 +1588,7 @@
         "conference": "Proc. IEEE Canadian Conference on Electrical and Computer Engineering (CCECE), Ontario, Canada, pp. 1945-1948.",
         "doi": "https://ieeexplore.ieee.org/document/4564883",
         "year": "2008",
+        "type": "conference",
         "domain": ["Networks"],
         "selective": false
     },
@@ -1416,6 +1598,7 @@
         "conference": "Proc. International Conference on Advanced Computing (ICAC), Maharashtra, pp. 1-4.",
         "doi": "https://link.springer.com/article/10.1007/s11390-009-9238-z",
         "year": "2008",
+        "type": "conference",
         "domain": ["Networks"],
         "selective": false
     },
@@ -1425,6 +1608,7 @@
         "conference": "Proc. International Conference on Signal Processing, Communications and Networking (ICSCN), Chennai, pp. 685-689.",
         "doi": "https://link.springer.com/article/10.1007/s11390-009-9238-z",
         "year": "2008",
+        "type": "conference",
         "domain": ["Networks"],
         "selective": false
     },
@@ -1434,6 +1618,7 @@
         "conference": "Proc. International Conference on Signal Processing, Communications and Networking (ICSCN), Chennai,  pp. 40-44.",
         "doi": "https://ieeexplore.ieee.org/document/4156580",
         "year": "2007",
+        "type": "conference",
         "domain": ["Networks"],
         "selective": false
     },
@@ -1443,6 +1628,7 @@
         "conference": "Proc. 5th International Conference on IT in Asia (CITA), Sarawak, Malaysia, pp. 306-308.",
         "doi": "https://link.springer.com/article/10.1007/s11390-009-9238-z",
         "year": "2007",
+        "type": "conference",
         "domain": ["Networks"],
         "selective": false
     },
@@ -1452,6 +1638,7 @@
         "conference": "Proc. IEEE National Conference on Information Communications and Convergence, Chennai, pp. 37-41.",
         "doi": "https://link.springer.com/article/10.1007/s11390-009-9238-z",
         "year": "2006",
+        "type": "conference",
         "domain": ["Networks"],
         "selective": false
     },
@@ -1461,6 +1648,7 @@
         "conference": "Proc. IEEE National Conference on Information Communications and Convergence, Chennai, pp. 12-18.",
         "doi": "https://link.springer.com/article/10.1007/s11390-009-9238-z",
         "year": "2006",
+        "type": "conference",
         "domain": ["Networks"],
         "selective": false
     },
@@ -1470,6 +1658,7 @@
         "conference": "Proc. National conference on Advanced Computing (NCAC), Chennai, pp. 108-113.",
         "doi": "https://link.springer.com/article/10.1007/s11390-009-9238-z",
         "year": "2006",
+        "type": "conference",
         "domain": ["Networks"],
         "selective": false
     },
@@ -1479,6 +1668,7 @@
         "conference": "Proc. International Conference on Wireless Networking and Mobile Computing (ICWNMC), Chennai,  pp. 111-115.i.",
         "doi": "https://www.scitepress.org/PublishedPapers/2005/25633/25633.pdf",
         "year": "2005",
+        "type": "conference",
         "domain": ["Networks"],
         "selective": false
     },
@@ -1488,6 +1678,7 @@
         "conference": "Proc. International Conference on Information Security (ICIS), Pondicherry, pp. 30-34.",
         "doi": "https://link.springer.com/article/10.1007/s11390-009-9238-z",
         "year": "2005",
+        "type": "conference",
         "domain": ["Networks"],
         "selective": false
     },
@@ -1497,6 +1688,7 @@
         "conference": "Proc. National Conference on Advances in Electronics & Telecommunication Engineering (NCAETE), Osmanabad, pp.139-144.",
         "doi": "https://link.springer.com/article/10.1007/s11390-009-9238-z",
         "year": "2005",
+        "type": "conference",
         "domain": ["Networks"],
         "selective": false
     },
@@ -1506,6 +1698,7 @@
         "conference": "Proc. National Conference on Mobile Computing, (NCMC), Chennai, pp. 94-99.",
         "doi": "https://link.springer.com/article/10.1007/s11390-009-9238-z",
         "year": "2005",
+        "type": "conference",
         "domain": ["Networks"],
         "selective": false
     },
@@ -1515,6 +1708,7 @@
         "conference": "Proc. National conference on Issues and Trends in Wireless Networks (IT-WiNS), Punjab, pp. 282-286.",
         "doi": "https://link.springer.com/article/10.1007/s11390-009-9238-z",
         "year": "2004",
+        "type": "conference",
         "domain": ["Networks"],
         "selective": false
     }

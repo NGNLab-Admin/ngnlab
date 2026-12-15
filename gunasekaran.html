@@ -14,7 +14,7 @@
 </head>
 <body>
     <div class="profile-container">
-        <div class="side-nav">
+        <div class="side-nav" id="sideNav">
             <div class="side-nav-header">
                 <div class="logo">
                     <img src="../assets/img/logo.jpg" alt="">
@@ -30,10 +30,10 @@
                     <li><a href="#educational-qualifications"><span><i class="fa-solid fa-graduation-cap"></i></span> <span>Education</span></a></li>
                     <li><a href="#professional-experience"><span><i class="fa-solid fa-briefcase"></i></span> <span>Professional Experience</span></a></li>
                     <li><a href="#honors"><span><i class="fa-solid fa-award"></i></i></span> <span>Honors & Awards</span></a></li>
-                    <li><a href="#paper-presentation"><span><i class="fas fa-presentation"></i></span> Paper Presentations</a></li>
-                    <li><a href="#invited-talks"><span><i class="fa-sharp fa-solid fa-podium-star fa-fw"></i></span> <span>Invited Talks & Visits</span></a></li>
+                    <li><a href="#paper-presentation"><span><i class="fas fa-presentation"></i></span> <span>Paper Presentations</span></a></li>
+                    <li><a href="#invited-talks"><span><i class="fa-sharp fa-solid fa-podium-star fa-fw"></i></span> <span>International Academic Engagements</span></a></li>
                     <li><a href="#professional-activities"><span><i class="fa-solid fa-list-check"></i></span> <span>Professional Activities</span></a></li>
-                    <li><a href="#projects"><span><i class="fas fa-code"></i></span> <span>Funded Projects</span></a></li>     
+                    <li><a href="#projects"><span><i class="fas fa-code"></i></span> <span>Research Projects</span></a></li>     
                     <li><a href="#consultancy"><span><i class="fas fa-briefcase"></i></span> <span>Consultancy Projects</span></a></li>
                     <li><a href="#patents"><span><i class="fa-solid fa-book"></i></span> <span>Patents</span></a></li>
                     <li><a href="#publications"><span><i class="fa-solid fa-newspaper"></i></span> <span>Publications</span></a></li>
@@ -43,6 +43,9 @@
         <div class="profile">
             <div class="header">
                 <div class="header-left">
+                    <button class="nav-toggle" id="navToggle" aria-label="Toggle side navigation" aria-expanded="true" aria-controls="sideNav">
+                        <i class="fa-solid fa-bars"></i>
+                    </button>
                     <h2>Gunasekaran Raja</h2>
                 </div>
                 <div class="header-right">
@@ -50,6 +53,26 @@
                     <span>Home</span>
                 </div>
             </div>
+
+                        <div class="stats-ticker" aria-label="Academic highlights">
+                <div class="stats-track">
+                    <div class="stats-group">
+                        <span class="stats-item"><b>23+</b> Years Academic Experience</span>
+                        <span class="stats-item"><b>160</b> Publications</span>
+                        <span class="stats-item"><b>3,200+</b> Citations</span>
+                        <span class="stats-item"><b>34</b> h-index</span>
+                        <span class="stats-item"><b>INR 43.5M</b> Research Funding</span>
+                    </div>
+                    <div class="stats-group" aria-hidden="true">
+                        <span class="stats-item"><b>23+</b> Years Academic Experience</span>
+                        <span class="stats-item"><b>160</b> Publications</span>
+                        <span class="stats-item"><b>3,200+</b> Citations</span>
+                        <span class="stats-item"><b>34</b> h-index</span>
+                        <span class="stats-item"><b>INR 43.5M</b> Research Funding</span>
+                    </div>
+                </div>
+            </div>
+
             <section id="personal-information">
                 <div class="section-title">Personal Details</div>
                 <div class="section-content">
@@ -58,40 +81,44 @@
                             <img src="../assets/img/people/gunasekaran.jpg" alt="">
                         </div>
                         <div class="personal-section-right">
-                            <div class="personal-information">
-                                <div class="name">Gunasekaran Raja</div>
-                                <div class="personal-header">
-                                    <span class="design">Professor</span>
-                                    <h5>- Department of Computer Technology</h5>
-                                </div>
-                                
-                                <!-- <div class="personal-header">
-                                    <span class="design">Director</span>
-                                    <h5>- Internal Quality Assurance Cell (IQAC)</h5>
-                                   
-                        </div> -->
-                        Anna University, Chennai
-                            </div>
                             <div class="other">
-                                <div class="contact-header">
-                                    <div class="contact-details">
-                                        <div class="cont"><a href="tel: +44 22516222" ><i class="fa fa-phone"></i>044-22516222</a></div>
-                                        <!--<div class="cont"><a href="tel: +44 22358580" ><i class="fa fa-phone"></i>044-22358580</a></div>-->
-                                        <div class="cont"><a href="mailto:gunasekaran@annauniv.edu" ><i class="fa fa-envelope"></i>gunasekaran@annauniv.edu</a></div>
-                                        <div class="cont"><a href="mailto:gunamit@annauniv.edu" ><i class="fa fa-envelope"></i>gunasekaran@mitindia.edu</a></div>
+
+                                <!-- Column 1: name, roles and contact -->
+                                <div class="details-main">
+                                    <div class="personal-information">
+                                        <div class="name">Gunasekaran Raja</div>
+                                        <div class="personal-header">
+                                            <span class="design">Professor</span>
+                                            <h5>- Department of Computer Technology</h5>
+                                        </div>
+                                        <div class="personal-header">
+                                            <span class="design">Principal Investigator</span>
+                                            <h5>- NGNLab & 6G-UCLab</h5>
+                                        </div>
+                                        Anna University, Chennai, India
                                     </div>
-                                    <div class="links">
-                                        <div class="title">Academic Identity</div>
-                                        <ul>
-                                            <li><a href="https://annauniv.irins.org/profile/117759" target="_blank">IRINS</a></li>
-                                            <li><a href="http://www.orcid.org/0000-0002-2253-7648" target="_blank">Orcid</a></li>
-                                            <li><a href="http://www.scopus.com/authid/detail.url?authorId=24824293300" target="_blank">Scopus</a></li>
-                                            <li><a href="https://www.webofscience.com/wos/author/rid/AAD-8076-2022" target="_blank">Web of Science</a></li>
-                                            <li><a href="http://scholar.google.co.in/citations?user=-QzZ6jUAAAAJ" target="_blank">Google Scholar</a></li>
-                                            <!-- <li><a href="">Item</a></li> -->
-                                        </ul>
+                                    <div class="contact-details">
+                                        <div class="cont"><a href="tel: +91 4422516222"><i class="fa fa-tty"></i>+91 044 2251 6222</a></div>
+                                        <div class="cont"><a href="tel: +91 9962690099"><i class="fa fa-phone"></i>+91 99626 90099</a></div>
+                                        <div class="cont"><a href="mailto:gunasekaran@annauniv.edu"><i class="fa fa-envelope"></i>gunasekaran@annauniv.edu</a></div>
+                                        <div class="cont"><a href="mailto:dr.r.gunasekaran@ieee.org"><i class="fa fa-envelope"></i>dr.r.gunasekaran@ieee.org</a></div>
                                     </div>
                                 </div>
+
+                                <!-- Column 2: Academic Identity (keep your current <ul> with the icons) -->
+                                <div class="links">
+                                    <div class="title">Academic Identity</div>
+                                    <ul>
+                                        <li><a href="http://scholar.google.co.in/citations?user=-QzZ6jUAAAAJ" target="_blank"><i class="fa-solid fa-graduation-cap"></i>Google Scholar</a></li>
+                                        <li><a href="http://www.scopus.com/authid/detail.url?authorId=24824293300" target="_blank"><i class="fa-solid fa-database"></i>Scopus</a></li>
+                                        <li><a href="https://www.webofscience.com/wos/author/rid/AAD-8076-2022" target="_blank"><i class="fa-solid fa-globe"></i>Web of Science</a></li>
+                                        <li><a href="http://www.orcid.org/0000-0002-2253-7648" target="_blank"><i class="fa-brands fa-orcid"></i>ORCID</a></li>
+                                        <li><a href="https://annauniv.irins.org/profile/117759" target="_blank"><i class="fa-solid fa-building-columns"></i>IRINS</a></li>
+                                        <li><a href="https://www.linkedin.com/in/gunasekaranraja/" target="_blank"><i class="fa-brands fa-linkedin"></i>LinkedIn</a></li>
+                                    </ul>
+                                </div>
+
+                                <!-- Column 3: Area of Interests -->
                                 <div class="area-of-interests">
                                     <div class="title">Area of Interests</div>
                                     <ul>
@@ -102,12 +129,13 @@
                                         <li>Quantum-Enabled Networking</li>
                                     </ul>
                                 </div>
+
                             </div>
                         </div>
                     </div>
                 </div>
             </section>
-            <section id="educational-qualifications">
+            <!-- <section id="educational-qualifications">
                 <div class="section-title">Education</div>
                 <div class="section-content">
                     <div class="education-section">
@@ -198,21 +226,97 @@
                         </div>
                     </div>
                 </div>
+            </section> -->
+
+                        <section id="educational-qualifications">
+                <div class="section-title">Education</div>
+                <div class="section-content">
+                    <ul class="tl-list">
+                        <li class="tl-item">
+                            <div class="tl-when">2010</div>
+                            <div class="tl-what">Ph.D., Computer Science and Engineering</div>
+                            <div class="tl-where">Anna University, Chennai</div>
+                        </li>
+                        <li class="tl-item">
+                            <div class="tl-when">2002</div>
+                            <div class="tl-what">M.E., Computer Science and Engineering</div>
+                            <div class="tl-where">Bharathiar University, India</div>
+                        </li>
+                        <li class="tl-item">
+                            <div class="tl-when">2001</div>
+                            <div class="tl-what">B.E., Computer Science and Engineering</div>
+                            <div class="tl-where">University of Madras, Chennai, India</div>
+                        </li>
+                    </ul>
+
+                    <div class="tl-group">Postdoctoral Experience</div>
+                    <ul class="tl-list">
+                        <li class="tl-item">
+                            <div class="tl-when">September 2014 – September 2015</div>
+                            <div class="tl-what">Postdoctoral Fellow, Department of Computer Science</div>
+                            <div class="tl-where">University of California, Davis, USA</div>
+                        </li>
+                    </ul>
+                </div>
             </section>
+            <section id="professional-experience">
+                <div class="section-title">Professional Experience</div>
+                <div class="section-content">
+                    <div class="tl-group">Anna University, Chennai, India</div>
+                    <ul class="tl-list">
+                        <li class="tl-item current">
+                            <div class="tl-when">2015 – Present</div>
+                            <div class="tl-what">Professor</div>
+                            <div class="tl-where">Department of Computer Technology</div>
+                        </li>
+                        <li class="tl-item">
+                            <div class="tl-when">January 2022 – January 2025</div>
+                            <div class="tl-what">Director</div>
+                            <div class="tl-where">Internal Quality Assurance Cell (IQAC)</div>
+                        </li>
+                        <li class="tl-item">
+                            <div class="tl-when">December 2018 – March 2022</div>
+                            <div class="tl-what">Professor &amp; Head</div>
+                            <div class="tl-where">Department of Computer Technology</div>
+                        </li>
+                        <li class="tl-item">
+                            <div class="tl-when">2012 – 2015</div>
+                            <div class="tl-what">Associate Professor</div>
+                            <div class="tl-where">Department of Computer Technology</div>
+                        </li>
+                        <li class="tl-item">
+                            <div class="tl-when">2008 – 2012</div>
+                            <div class="tl-what">Assistant Professor (Senior Grade)</div>
+                            <div class="tl-where">Department of Computer Technology</div>
+                        </li>
+                        <li class="tl-item">
+                            <div class="tl-when">2005 – 2008</div>
+                            <div class="tl-what">Lecturer</div>
+                            <div class="tl-where">Department of Information Technology</div>
+                        </li>
+                    </ul>
+
+                    <div class="tl-group">B.S. Abdur Rahman University, Chennai, India</div>
+                    <ul class="tl-list">
+                        <li class="tl-item">
+                            <div class="tl-when">2003 – 2005</div>
+                            <div class="tl-what">Lecturer</div>
+                            <div class="tl-where">Department of Computer Science and Engineering</div>
+                        </li>
+                    </ul>
+                </div>
+            </section>
+
             <section id="honors">
                 <div class="section-title">Honors & Awards</div>
                 <div class="awards-container"></div>
             </section>
             <section id="paper-presentation">
                 <div class="section-title">Paper Presentations at International Conferences</div>
-                <div class="section-content">
-                    <div class="paper-presentation-container">
-                        <ul></ul>
-                    </div>
-                </div>
+                <div class="paper-presentation-container"></div>
             </section>
             <section id="invited-talks">
-                <div class="section-title">Invited Talks & Visits</div>
+                <div class="section-title">International Academic Engagements</div>
                 <div class="section-content">
                     <div class="invited-talks-container">
                         <ul></ul>
@@ -224,22 +328,22 @@
                 <div class="section-content">
                     <div class="professional-activity">
                         <span>Principal Investigator:</span>
-                        NGNLab and 6G Ubiquitous Connectivity Lab, Department of Computer Technology, Anna University, MIT Campus
-                    </div>
-                    <div class="professional-activity">
-                        <span>Organizer:</span>
-                        A Transnational Workshop on Smart Technologies for Societal Health (STSH 2024) jointly with Queen’s University Belfast, UK
-                    </div>
-                    <div class="professional-activity">
-                        <span>Convener:</span>
-                        9th, 10th, and 11th International Conference on Advanced Computing (ICoAC2017, ICoAC2018, ICoAC2019)
+                        Next Generation Networks Lab (NGNLab) and 6G Ubiquitous Connectivity Lab (6G-UCLab), Department of Computer Technology, Anna&nbsp;University, Chennai, India
                     </div>
                     <div class="professional-activity">
                         <span>International External Advisor (IEA):</span>
-                        for the Department of Electrical and Electronic Engineering, Universiti Teknologi Petronas (UTP), Malaysia, April 2023 to June 2025
+                        Department of Electrical and Electronic Engineering, Universiti Teknologi PETRONAS (UTP), Malaysia | 2023 - 2027
                     </div>
                     <div class="professional-activity">
-                        <span>Membership in Professional Bodies:</span>
+                        <span>Conference Convener:</span>
+                        9th, 10th, and 11th International Conference on Advanced Computing (ICoAC2017 - 2019)
+                    </div>
+                    <div class="professional-activity">
+                        <span>Workshop Organizer:</span>
+                        A Transnational Workshop on Smart Technologies for Societal Health (STSH 2024) jointly organized with Queen’s University Belfast, UK
+                    </div>
+                    <div class="professional-activity">
+                        <span>Professional Memberships:</span>
                         Senior Member of IEEE and ACM
                     </div>
 <!--                     <div class="professional-activity">
@@ -256,21 +360,35 @@
                         Teachers Recruitment Board (TRB), Tamil Nadu - Online Examination Conduction
                     </div> -->
                     <div class="professional-activity">
+                        <span>IEEE Technical Committee Member:</span>
+                        <ol>
+                            <li>Communications Quality and Reliability Management (CQRM), IEEE Communications Society | Since 2024</li>
+                            <li>Committee on Drones, IEEE Vehicular Technology Society | Since 2024</li>
+                        </ol>
+                    </div>
+                    <div class="professional-activity">
+                        <span>IEEE Conference Co-Chair:</span>
+                        <ol>
+                            <li>Technical Track: 5G and Future Networks Special Verticals (IEEE FNWF 2024), Dubai</li>
+                            <li>Workshop: Advances in AI-Driven Data Mining for Autonomous Systems (AIDM-AS), IEEE ICDM 2024, Abu Dhabi</li>
+                        </ol>
+                    </div>
+                    <div class="professional-activity">
                         <span>Journal Reviewer:</span>
-                        IEEE, ACM, Elsevier, Springer Publications
+                        IEEE TVT, IoT, TMC, GLOBECOM, ICC, ANTS, etc.
                     </div>
                     <div class="professional-activity">
                         <span>Ph.D. Students Advised:</span>
-                        8
+                        10
                     </div>
                      <div class="professional-activity">
                         <span>Ph.D. Students Advising:</span>
-                        5
+                        3
                     </div>
                 </div>
             </section>
             <section id="projects">
-                <div class="section-title">Funded Projects</div>
+                <div class="section-title">Research Projects</div>
                 <div class="projects-container"></div>
             </section>
             <section id="consultancy">

@@ -1,4 +1,43 @@
 let href = document.querySelector(".header-right")
+
+// Collapsible side navigation
+const navToggle = document.getElementById("navToggle")
+const profileContainer = document.querySelector(".profile-container")
+function setNavCollapsed(collapsed) {
+    profileContainer.classList.toggle("nav-collapsed", collapsed)
+    navToggle.setAttribute("aria-expanded", String(!collapsed))
+    try { localStorage.setItem("navCollapsed", collapsed ? "1" : "0") } catch (e) {}
+}
+navToggle.addEventListener("click", () => {
+    setNavCollapsed(!profileContainer.classList.contains("nav-collapsed"))
+})
+try {
+    if (localStorage.getItem("navCollapsed") === "1") setNavCollapsed(true)
+} catch (e) {}
+
+// Hover labels for the collapsed (icon-only) side navigation
+const navTip = document.createElement("div")
+navTip.className = "nav-tip"
+document.body.appendChild(navTip)
+document.querySelectorAll(".side-nav-links a").forEach(link => {
+    const label = link.textContent.replace(/\s+/g, " ").trim()
+    link.setAttribute("aria-label", label)
+    const show = () => {
+        if (!profileContainer.classList.contains("nav-collapsed")) return
+        const r = link.getBoundingClientRect()
+        navTip.textContent = label
+        navTip.style.top = (r.top + r.height / 2) + "px"
+        navTip.style.left = (r.right + 8) + "px"
+        navTip.classList.add("show")
+    }
+    const hide = () => navTip.classList.remove("show")
+    link.addEventListener("mouseenter", show)
+    link.addEventListener("mouseleave", hide)
+    link.addEventListener("focus", show)
+    link.addEventListener("blur", hide)
+    link.addEventListener("click", hide)
+})
+
 // import publications from "../data/publications.json" assert { type: "json" }
 let publications = []
 fetch("../data/publications.json")
@@ -177,7 +216,7 @@ let paperPresentations = [
     },
     {
         title: "Throughput Enhancement in Ad hoc networks using Virtual Carrier Sensing Mechanisms",
-        conference: "ICEIE, 2010",
+        conference: "ICEIE 2010",
         country: "Kyoto, Japan"
     },
     {
@@ -201,110 +240,209 @@ let paperPresentations = [
         country: "Sarawak, Malaysia & Singapore"
     },
 ]
-let paperPresentationContainer = document.querySelector(".paper-presentation-container ul")
+let paperPresentationContainer = document.querySelector(".paper-presentation-container")
 function displayPapers() {
-    paperPresentations.forEach(paperPresentation => {
-        let returnHtml = document.createElement("li")
-        returnHtml.innerHTML =  `${paperPresentation.title}, <span>${paperPresentation.conference}</span>, <span>${paperPresentation.country}</span>`
-        paperPresentationContainer.appendChild(returnHtml)
+    paperPresentations.forEach(paper => {
+        let card = document.createElement("div")
+        card.classList.add("single-paper")
+        card.innerHTML = `
+            <div class="paper-title">${paper.title}</div>
+            <div class="paper-venue">
+                <span class="paper-conference">${paper.conference}</span>
+                <span class="paper-location">${paper.country}</span>
+            </div>
+        `
+        paperPresentationContainer.appendChild(card)
     })
 }
 displayPapers()
-let invitedTalks = [ 
-     {
-        title: "Visiting Researcher:",
-        location: "Department of Computer Science, Munster Technological University, Ireland",
-        date: "June 22-29, 2025 and May 21-27, 2026"
-    },
-     {
-        title: "Invited Visit:",
-        location: "Faculty of Computer Science and Information Technology, Universiti Malaya, Malaysia",
-        date: "November 21, 2025"
+// let invitedTalks = [ 
+//      {
+//         title: "Visiting Researcher:",
+//         location: "Department of Computer Science, Munster Technological University, Ireland",
+//         date: "June 22-29, 2025 and May 21-27, 2026"
+//     },
+//      {
+//         title: "Invited Visit:",
+//         location: "Faculty of Computer Science and Information Technology, Universiti Malaya, Malaysia",
+//         date: "November 21, 2025"
+//     },
+//     {
+//         title: "International External Advisor:",
+//         location: "Department of Electrical and  Electronics Engineering, Universiti Teknologi Petronas, Malaysia",
+//         date: " October 16-20, 2023 and November 17-21, 2025"
+//     },
+//     {
+//         title: "Intelligent Autonomous UAV Navigation under Partially Observable Spaces",
+//         location: "University of Applied Sciences Jena, Germany",
+//         date: "October 4, 2023"
+//     },
+//     {
+//         title: "Visiting Scientist:",
+//         location: "Department of Electrical Engineering & Information Technology, University of Applied Sciences Jena, Germany",
+//         date: "September 26 to October 02, 2023"
+//     },
+//     {
+//         title: "6G-Assisted UAV-Truck Networks: Towards Efficient Essential Services Delivery Applications",
+//         location: "Department of Electronic and Electrical Engineering, Trinity College Dublin, Ireland",
+//         date: "February 24, 2023"
+//     },
+//     {
+//         title: "Visiting Researcher:",
+//         location: "Department of Electronic and Electrical Engineering, Trinity College Dublin, Ireland",
+//         date: "February 20-24, 2023"
+//     },
+//     {
+//         title: "Convergence of AI and IoT for building Intelligent Society, Rochester Institute of Technology",
+//         location: "Rochester, USA",
+//         date: "October 8, 2019"
+//     },
+//     {
+//         title: "Seamless Handoff in 5G Networks: Opportunities and Security Challenges",
+//         location: "National University of Singapore, Singapore",
+//         date: "February 26, 2019"
+//     },
+//     {
+//         title: "An Optimised LTE - WiFi Data Offloading Technique for SDN-Assisted 5G Networks",
+//         location: "Department of Computer Science, University of California, Davis, USA",
+//         date: "June 3, 2016"
+//     },
+//     {
+//         title: "Visiting Researcher:",
+//         location: "Network Labs, Department of Computer Science, University of California, Davis, USA",
+//         date: "June 2-8, 2016"
+//     },
+//     {
+//         title: "Scheduling in LTE-Advanced: Key Design Issues and Recent Trends- A Survey",
+//         location: "Department of Electrical Engineering, University of South Florida, USA",
+//         date: "April 17, 2015"
+//     },
+//     {
+//         title: "Visiting Researcher: ",
+//         location: "iCONS Lab, Department of Electrical Engineering, University of South Florida, USA",
+//         date: "April 10-17, 2015"
+//     },
+//     {
+//         title: "Challenges in IEEE 802.16 Broadband Wireless Access",
+//         location: "Department of Electronics and Computer Engineering, Brunel University, London, UK",
+//         date: "April 23, 2009"
+//     },
+//     {
+//         title: "WiMAX – Wireless Broadband Technologies – Research Trends",
+//         location: "The Institution of Engineers (India), Karnataka State Centre, Bangalore",
+//         date: "March 12, 2010"
+//     },
+// ]
+// let invitedTalksContainer = document.querySelector(".invited-talks-container ul")
+// function displayTalks() {
+//     invitedTalks.forEach(invitedTalks => {
+//         let talkHtml = document.createElement("li")
+//         talkHtml.innerHTML =  `${invitedTalks.title} <span>${invitedTalks.location}</span>, ${invitedTalks.date}`
+//         invitedTalksContainer.appendChild(talkHtml)
+//     })
+// }
+// displayTalks()
+
+let invitedTalks = [
+    {
+        institution: "Munster Technological University, Ireland",
+        roles: ["Visiting Researcher"],
+        date: "June 2025 & May 2026"
     },
     {
-        title: "International External Advisor:",
-        location: "Department of Electrical and  Electronics Engineering, Universiti Teknologi Petronas, Malaysia",
-        date: " October 16-20, 2023 and November 17-21, 2025"
+        institution: "Universiti Malaya, Malaysia",
+        roles: ["Invited Academic Visit"],
+        date: "November 2025"
     },
     {
-        title: "Intelligent Autonomous UAV Navigation under Partially Observable Spaces",
-        location: "University of Applied Sciences Jena, Germany",
-        date: "October 4, 2023"
+        institution: "University of Applied Sciences Jena, Germany",
+        roles: ["Invited Talk", "Visiting Scientist"],
+        talk: "Intelligent Autonomous UAV Navigation under Partially Observable Spaces",
+        date: "October 2023"
     },
     {
-        title: "Visiting Scientist:",
-        location: "Department of Electrical Engineering & Information Technology, University of Applied Sciences Jena, Germany",
-        date: "September 26 to October 02, 2023"
+        institution: "Trinity College Dublin, Ireland",
+        roles: ["Invited Talk", "Visiting Researcher"],
+        talk: "6G-Assisted UAV-Truck Networks: Towards Efficient Essential Services Delivery Applications",
+        date: "February 2023"
     },
     {
-        title: "6G-Assisted UAV-Truck Networks: Towards Efficient Essential Services Delivery Applications",
-        location: "Department of Electronic and Electrical Engineering, Trinity College Dublin, Ireland",
-        date: "February 24, 2023"
+        institution: "Rochester Institute of Technology, USA",
+        roles: ["Invited Talk"],
+        talk: "Convergence of AI and IoT for Building an Intelligent Society",
+        date: "October 2019"
     },
     {
-        title: "Visiting Researcher:",
-        location: "Department of Electronic and Electrical Engineering, Trinity College Dublin, Ireland",
-        date: "February 20-24, 2023"
+        institution: "National University of Singapore, Singapore",
+        roles: ["Invited Talk"],
+        talk: "Seamless Handoff in 5G Networks: Opportunities and Security Challenges",
+        date: "February 2019"
     },
     {
-        title: "Convergence of AI and IoT for building Intelligent Society, Rochester Institute of Technology",
-        location: "Rochester, USA",
-        date: "October 8, 2019"
+        institution: "University of California, Davis, USA",
+        roles: ["Invited Talk", "Visiting Researcher"],
+        talk: "An Optimised LTE–WiFi Data Offloading Technique for SDN-Assisted 5G Networks",
+        date: "June 2016"
     },
     {
-        title: "Seamless Handoff in 5G Networks: Opportunities and Security Challenges",
-        location: "National University of Singapore, Singapore",
-        date: "February 26, 2019"
+        institution: "University of South Florida, USA",
+        roles: ["Invited Talk", "Visiting Researcher"],
+        talk: "Scheduling in LTE-Advanced: Key Design Issues and Recent Trends – A Survey",
+        date: "April 2015"
     },
     {
-        title: "An Optimised LTE - WiFi Data Offloading Technique for SDN-Assisted 5G Networks",
-        location: "Department of Computer Science, University of California, Davis, USA",
-        date: "June 3, 2016"
+        institution: "Institution of Engineers (India), Karnataka State Centre, Bangalore",
+        roles: ["Invited Talk"],
+        talk: "WiMAX – Wireless Broadband Technologies – Research Trends",
+        date: "March 2010"
     },
     {
-        title: "Visiting Researcher:",
-        location: "Network Labs, Department of Computer Science, University of California, Davis, USA",
-        date: "June 2-8, 2016"
-    },
-    {
-        title: "Scheduling in LTE-Advanced: Key Design Issues and Recent Trends- A Survey",
-        location: "Department of Electrical Engineering, University of South Florida, USA",
-        date: "April 17, 2015"
-    },
-    {
-        title: "Visiting Researcher: ",
-        location: "iCONS Lab, Department of Electrical Engineering, University of South Florida, USA",
-        date: "April 10-17, 2015"
-    },
-    {
-        title: "Challenges in IEEE 802.16 Broadband Wireless Access",
-        location: "Department of Electronics and Computer Engineering, Brunel University, London, UK",
-        date: "April 23, 2009"
-    },
-    {
-        title: "WiMAX – Wireless Broadband Technologies – Research Trends",
-        location: "The Institution of Engineers (India), Karnataka State Centre, Bangalore",
-        date: "March 12, 2010"
+        institution: "Brunel University, London, UK",
+        roles: ["Invited Talk"],
+        talk: "Challenges in IEEE 802.16 Broadband Wireless Access",
+        date: "April 2009"
     },
 ]
 let invitedTalksContainer = document.querySelector(".invited-talks-container ul")
 function displayTalks() {
-    invitedTalks.forEach(invitedTalks => {
-        let talkHtml = document.createElement("li")
-        talkHtml.innerHTML =  `${invitedTalks.title} <span>${invitedTalks.location}</span>, ${invitedTalks.date}`
-        invitedTalksContainer.appendChild(talkHtml)
+    invitedTalks.forEach(item => {
+        let li = document.createElement("li")
+        li.classList.add("engagement")
+        let roles = item.roles.map(r => `<span class="role-tag">${r}</span>`).join("")
+        li.innerHTML = `
+            <div class="engagement-head">
+                <span class="institution">${item.institution}</span>${roles}<span class="engagement-date">${item.date}</span>
+            </div>
+            ${item.talk ? `<div class="engagement-talk">“${item.talk}”</div>` : ""}
+        `
+        invitedTalksContainer.appendChild(li)
     })
 }
 displayTalks()
-console.log(publications.publications[0].year);
+
+//console.log(publications.publications[0].year);
 // let publications = []
 let activeYear = "2023"
 // import publications from "../data/publications.json" assert { type: "json" }
+// Order: year (newest first) → journal → transaction → conference → month → day (newest first).
+// Papers with no "type" are treated as journals.
+// Papers without a month/day are placed after the dated ones in the same group.
+function sortPublications(list) {
+    const TYPE_RANK = { journal: 0, transaction: 1, conference: 2 }
+    const rank = p => TYPE_RANK[p.type] ?? TYPE_RANK.journal
+
+    return [...list].sort((a, b) =>
+        Number(b.year) - Number(a.year)
+        || rank(a) - rank(b)
+        || (Number(b.month) || 0) - (Number(a.month) || 0)
+        || (Number(b.day) || 0) - (Number(a.day) || 0)
+    )
+}
 function renderPublication() {
     let currentYear = null
     let count = 0
     const publicationsContainer = document.querySelector(".publications-container")
-    publications.forEach(publication => {
+    sortPublications(publications).forEach(publication => {
         if(publication.selective === true) {
             count++;
             if(publication.year !== currentYear) {
@@ -367,7 +505,7 @@ function renderPatents() {
             }*/
             let parentDiv = document.createElement("div")
             parentDiv.classList.add("publication")
-            let titleDiv = document.createElement("a")
+            let titleDiv = document.createElement("div")
             titleDiv.classList.add("title")
             titleDiv.innerText = patent.title
             let authorDiv = document.createElement("div")

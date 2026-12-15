@@ -24,6 +24,7 @@ html
     border-right: 1px solid #dcdcdc;
     overflow-y: auto;
     scrollbar-width: none;
+    flex-shrink: 0;
 }
 .side-nav-header {
     margin: auto;
@@ -83,6 +84,7 @@ html
 .profile {
     /* padding: 0 2em; */
     width: 100%;
+    min-width: 0;
 }
 .profile .header {
     background-color: #fff;
@@ -96,6 +98,7 @@ html
     justify-content: space-between;
     align-items: center;
     width: 100%;
+    height: 4rem; 
 }
 .profile .header h2, .profile .header h5 {
     margin: 0.1em 0;
@@ -135,7 +138,7 @@ html
     width: 10em;
     height: auto;
     object-fit: contain;
-    border-radius: 1em;
+    border-radius: 8px;
     margin-right: 2rem;
 }
 .profile section .section-content .personal-section .personal-section-right {
@@ -195,7 +198,7 @@ html
     font-weight: bold;
     margin: 0.7rem 0;
 }
-.profile section .section-content .personal-section .personal-section-right .other .area-of-interests ul {
+/* .profile section .section-content .personal-section .personal-section-right .other .area-of-interests ul {
     margin-top: 0.5em;
     display: grid;
     grid-template-columns: repeat(2,auto);
@@ -204,7 +207,27 @@ html
 }
 .profile section .section-content .personal-section .personal-section-right .other .area-of-interests ul li {
     list-style-type: none;
+} */
+
+.profile section .section-content .personal-section .personal-section-right .other .area-of-interests ul {
+    margin-top: 0.7em;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    max-width: 30rem;
 }
+/* .profile section .section-content .personal-section .personal-section-right .other .area-of-interests ul li {
+    list-style-type: none;
+    background: #EAF2FC;
+    color: #113E79;
+    border: 1px solid #C3E1FA;
+    border-radius: 999px;
+    padding: 0.35rem 0.85rem;
+    font-size: 0.9em;
+    font-weight: 600;
+    line-height: 1.2;
+} */
+
 .profile section .section-content .personal-section .personal-section-right .other .links {
     padding-right: 2rem;
     border-right: 1px solid #DCDCDC;
@@ -234,7 +257,7 @@ html
 .profile section .section-content .personal-section .personal-section-right .other .links ul li a:hover {
     font-weight: 600;
 }
-.profile section .education-section .education{
+/* .profile section .education-section .education{
     display: flex;
     align-items: center;
     gap: 0.3rem;
@@ -284,7 +307,108 @@ html
 }
 .profile section .education-section .education .details .location {
     color: #555;
+} */
+
+/* ---------- Moving stats ticker ---------- */
+.profile .stats-ticker {
+    background-color: #011F4B;
+    color: #fff;
+    overflow: hidden;
+    white-space: nowrap;
+    padding: 0.55rem 0;
+    margin-top: 1.5rem;
+    border-radius: 6px;
 }
+.profile .stats-track {
+    display: flex;
+    width: max-content;
+    animation: stats-scroll 30s linear infinite;
+}
+.profile .stats-ticker:hover .stats-track {
+    animation-play-state: paused;
+}
+.profile .stats-group {
+    display: flex;
+    flex-shrink: 0;
+}
+.profile .stats-item {
+    font-size: 0.95rem;
+    padding: 0 1.6rem;
+    position: relative;
+}
+.profile .stats-item::after {
+    content: "|";
+    position: absolute;
+    right: -0.2rem;
+    color: rgba(255, 255, 255, 0.35);
+}
+.profile .stats-item b {
+    color: #C3E1FA;
+    font-weight: 700;
+    margin-right: 0.2rem;
+}
+@keyframes stats-scroll {
+    from { transform: translateX(0); }
+    to   { transform: translateX(-50%); }
+}
+@media (prefers-reduced-motion: reduce) {
+    .profile .stats-track { animation: none; }
+    .profile .stats-ticker { overflow-x: auto; }
+}
+
+/* ---------- Timeline (Education & Professional Experience) ---------- */
+.profile section .tl-group {
+    font-size: 1rem;
+    font-weight: 700;
+    color: #141E61;
+    margin: 1.3rem 0 0.7rem;
+}
+.profile section .tl-group:first-child {
+    margin-top: 0.2rem;
+}
+.profile section .tl-list {
+    list-style: none;
+    margin: 0 0 0 6px;
+    padding: 0;
+    border-left: 2px solid #DCDCDC;
+}
+.profile section .tl-item {
+    position: relative;
+    padding: 0 0 0.95rem 1.6rem;   /* was 1.3rem: tighter spacing between entries */
+}
+.profile section .tl-item:last-child {
+    padding-bottom: 0.2rem;
+}
+.profile section .tl-item::before {
+    content: "";
+    box-sizing: border-box;
+    position: absolute;
+    left: -1px;                    /* the line is 2px wide, so its centre is 1px left of the item edge */
+    top: 0.2rem;
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background: #fff;
+    border: 2px solid #295FAF;
+    transform: translateX(-50%);   /* centres the circle on that point exactly */
+}
+.profile section .tl-item.current::before {
+    background: #295FAF;
+}
+.profile section .tl-when {
+    font-size: 0.95rem;
+    font-weight: 600;
+    color: #555;
+}
+.profile section .tl-what {
+    font-size: 1.1rem;
+    font-weight: 600;
+    margin: 1px 0;                 /* was 2px */
+}
+.profile section .tl-where {
+    color: #555;
+}
+
 .profile section .projects-container .single-project {
     background-color: #FFFFFF;
     padding: 0.5rem;
@@ -348,18 +472,8 @@ html
 .profile section .professional-activity span {
     font-weight: bold;
 }
-.profile section .paper-presentation-container ul {
-    padding: 0.3rem;
-}
-.profile section .paper-presentation-container ul li {
-    list-style-type: square;
-    margin: 0.7rem;
-    line-height: 140%;
-}
-.profile section .paper-presentation-container ul li span {
-    font-weight: bold;
-}
-.profile section .invited-talks-container ul {
+
+/* .profile section .invited-talks-container ul {
     padding: 0.3rem;
 }
 .profile section .invited-talks-container ul li {
@@ -369,7 +483,8 @@ html
 }
 .profile section .invited-talks-container ul li span {
     font-weight: bold;
-}
+} */
+
 .profile section .year-change {
     padding: 0.5rem 0;
 }
@@ -456,4 +571,317 @@ html
     height: 2em;
     background-color: #DCDCDC;
     border: 2px solid #DCDCDC;
+}
+
+
+/* ---------- Personal details: contact, identity and interests in one row ---------- */
+.profile section .section-content .personal-section .personal-section-right .other {
+    flex-wrap: wrap;
+    gap: 1.5rem 0;
+}
+.profile section .section-content .personal-section .personal-section-right .other .contact-header {
+    display: contents;
+}
+.profile section .section-content .personal-section .personal-section-right .other .contact-details {
+    margin-right: 1.5rem;
+}
+.profile section .section-content .personal-section .personal-section-right .other .contact-details a {
+    margin-right: 1.5rem;
+}
+.profile section .section-content .personal-section .personal-section-right .other .links {
+    padding: 0 1.5rem;
+}
+
+/* Area of Interests as plain text */
+.profile section .section-content .personal-section .personal-section-right .other .area-of-interests {
+    flex: 1 1 230px;
+    min-width: 0;
+    padding-right: 0;
+    border-right: none;
+}
+.profile section .section-content .personal-section .personal-section-right .other .area-of-interests ul {
+    display: block;
+    margin: 0.5em 0 0 1.1rem;
+    padding: 0;
+}
+.profile section .section-content .personal-section .personal-section-right .other .area-of-interests ul li {
+    list-style: square;
+    background: none;
+    border: none;
+    border-radius: 0;
+    padding: 0.2rem 0;
+    font-size: 1em;
+    font-weight: 400;
+    line-height: 1.3;
+    color: #222;
+}
+.profile section .section-content .personal-section .personal-section-right .other .area-of-interests ul li::marker {
+    color: #295FAF;
+}
+@media screen and (min-width: 1450px) {
+    .profile section .section-content .personal-section .personal-section-right .other .area-of-interests {
+        padding-left: 1.5rem;
+    }
+}
+
+/* ---------- Academic Identity with icons ---------- */
+.profile section .section-content .personal-section .personal-section-right .other .links ul {
+    grid-template-columns: 1fr;
+    row-gap: 0.55rem;
+}
+.profile section .section-content .personal-section .personal-section-right .other .links ul li a {
+    display: flex;
+    align-items: center;
+    gap: 0.7rem;
+    text-decoration: none;
+    color: #222;
+}
+.profile section .section-content .personal-section .personal-section-right .other .links ul li a i {
+    width: 1.3em;
+    text-align: center;
+    font-size: 1.05em;
+    color: #295FAF;
+}
+.profile section .section-content .personal-section .personal-section-right .other .links ul li a:hover {
+    text-decoration: underline;
+    font-weight: 400;
+}
+
+/* ---------- Collapsible side navigation ---------- */
+.side-nav {
+    overflow-x: hidden;
+    transition: width 0.25s ease;
+}
+
+.profile .header .header-left {
+    display: flex;
+    align-items: center;
+    gap: 0.9rem;
+}
+.nav-toggle {
+    width: 2.3rem;
+    height: 2.3rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #fff;
+    border: 1px solid #DCDCDC;
+    border-radius: 6px;
+    color: #141E61;
+    font-size: 1.05rem;
+    cursor: pointer;
+}
+.nav-toggle:hover {
+    background: #EAF2FC;
+}
+
+/* ---------- Paper presentations as cards ---------- */
+.profile section .paper-presentation-container .single-paper {
+    background-color: #FFFFFF;
+    padding: 0.5rem;
+    border: 1px solid #DCDCDC;
+    margin: 0.4rem 0;
+    border-radius: 6px;
+}
+.profile section .paper-presentation-container .paper-title {
+    font-size: 1.1rem;
+    font-weight: 600;
+}
+.profile section .paper-presentation-container .paper-venue {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    margin: 0.4rem 0 0.1rem;
+}
+.profile section .paper-presentation-container .paper-conference {
+    font-weight: 600;
+    font-size: 1em;
+    color: #113E79;
+}
+.profile section .paper-presentation-container .paper-location {
+    font-weight: 600;
+    font-size: 1em;
+    color: #113E79;
+}
+.profile section .paper-presentation-container .paper-location::before {
+    content: "|";
+    margin: 0 0.6rem;
+    font-weight: 400;
+    color: #113E79;
+}
+
+/* ---------- International Academic Engagements (single-line format) ---------- */
+.profile section .invited-talks-container ul {
+    list-style: none;
+    padding: 0;
+}
+.profile section .invited-talks-container ul li.engagement {
+    list-style: none;
+    margin: 0;
+    padding: 0.8rem 0.2rem;
+    border-bottom: 1px solid #DCDCDC;
+}
+.profile section .invited-talks-container ul li.engagement:last-child {
+    border-bottom: none;
+}
+.profile section .invited-talks-container .engagement-head {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    line-height: 1.4;
+}
+.profile section .invited-talks-container .institution {
+    font-size: 1.05rem;
+    font-weight: 700;
+    color: #000;
+}
+.profile section .invited-talks-container .role-tag,
+.profile section .invited-talks-container .engagement-date {
+    font-size: 1rem;
+    font-weight: 600;
+    color: #295FAF;
+}
+.profile section .invited-talks-container .role-tag::before,
+.profile section .invited-talks-container .engagement-date::before {
+    content: "|";
+    margin: 0 0.6rem;
+    font-weight: 400;
+    color: #999;
+}
+.profile section .invited-talks-container .engagement-talk {
+    margin-top: 0.3rem;
+    font-style: italic;
+    color: #555;
+    line-height: 1.4;
+}
+
+/* ---------- Personal details: three columns at the same level ---------- */
+#personal-information .personal-section {
+    container-type: inline-size;
+    container-name: pd;
+}
+#personal-information .personal-section-right {
+    flex: 1;
+    min-width: 0;
+}
+#personal-information .other {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+    margin: 0;
+}
+#personal-information .other .details-main {
+    min-width: 0;
+}
+#personal-information .other .contact-details {
+    margin: 1.2rem 0 0;
+    padding: 0;
+    border: none;
+}
+#personal-information .other .contact-details a {
+    margin-right: 0;
+}
+#personal-information .other .links,
+#personal-information .other .area-of-interests {
+    min-width: 0;
+    padding: 1rem 0 0;
+    border: none;
+    border-top: 1px solid #DCDCDC;
+}
+#personal-information .other .links .title,
+#personal-information .other .area-of-interests .title {
+    margin: 0 0 0.6rem;
+}
+
+/* Medium width: details + identity side by side, interests below */
+@container pd (min-width: 700px) {
+    #personal-information .other {
+        grid-template-columns: 1fr 1fr;
+    }
+    #personal-information .other .area-of-interests {
+        grid-column: 1 / -1;
+    }
+}
+
+/* Wide: all three in one row with dividers */
+@container pd (min-width: 1050px) {
+    #personal-information .other {
+        grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr) minmax(0, 1.3fr);
+        gap: 0;
+    }
+    #personal-information .other .details-main {
+        padding-right: 1.5rem;
+    }
+    #personal-information .other .links,
+    #personal-information .other .area-of-interests {
+        grid-column: auto;
+        padding: 0.2rem 0 0 1.5rem;
+        border-top: none;
+        border-left: 1px solid #DCDCDC;
+    }
+}
+
+/* Patent titles: plain text, not link-styled */
+.profile section .patents-container .publication .title {
+    color: #3F51B5;
+    cursor: default;
+}
+.profile section .patents-container .publication .title:hover {
+    text-decoration: none;
+}
+
+/* ---------- Sidebar collapses to an icon strip ---------- */
+.side-nav-links ul li a {
+    white-space: nowrap;
+}
+.profile-container.nav-collapsed .side-nav {
+    width: 64px;
+}
+.profile-container.nav-collapsed .side-nav-header {
+    height: 4rem;
+    padding: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.profile-container.nav-collapsed .side-nav-header .logo {
+    display: none;
+}
+.profile-container.nav-collapsed .side-nav-header::after {
+    content: "NGNLab";
+    display: block;
+    color: #fff;
+    font-weight: 700;
+    font-size: 0.8rem;
+    letter-spacing: 0;
+}
+.profile-container.nav-collapsed .side-nav-links ul li a {
+    justify-content: center;
+    padding: 0.8em 0;
+}
+.profile-container.nav-collapsed .side-nav-links ul li a i {
+    margin-right: 0;
+    justify-content: center;
+}
+.profile-container.nav-collapsed .side-nav-links ul li a > span:not(:first-child) {
+    display: none;
+}
+
+/* Hover label shown beside an icon in the strip */
+.nav-tip {
+    position: fixed;
+    transform: translateY(-50%);
+    background: #011F4B;
+    color: #fff;
+    font-size: 0.85rem;
+    padding: 0.35rem 0.7rem;
+    border-radius: 4px;
+    white-space: nowrap;
+    pointer-events: none;
+    opacity: 0;
+    transition: opacity 0.12s ease;
+    z-index: 20;
+}
+.nav-tip.show {
+    opacity: 1;
 }

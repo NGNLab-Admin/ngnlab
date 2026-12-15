@@ -2,7 +2,7 @@
   
   {
     "title": "Three NGNLab Papers to Be Presented at IEEE COMSNETS 2027, Bangalore",
-    "about": "TThree research papers from NGNLab, Anna University, have been accepted for presentation at the 19th IEEE International Conference on Communication Systems and Networks (COMSNETS 2027), to be held in Bangalore, India, from January 5-9, 2027. The accepted papers are 'BATS: A Behavior-Aware Telemetry Security Framework for UAV-Assisted O-RAN Control Loops', co-authored by Gunasekaran Raja, Karthikeyan Arunachalam, Ajay Mahesh Saritha, Maria Steve Suresh, Krishna Prasath Ramakrishnan, Ganesh Veeramani, and Kapal Dev; 'CURE: A Context and Urgency Aware Traffic Scheduler for 5G UPF Flow Management', co-authored by Karthikeyan Arunachalam, Subhasini Paulpandi, Amsa S, and Gunasekaran Raja; and 'ALMANS: Adaptive Lagrangian Multi-Agent RL for B5G Network Slicing with Heterogeneous QoS Constraints', co-authored by Gunasekaran Raja, Arihanth Parswanath Anathakumar, and Swaminathan R.",
+    "about": "Three research papers from NGNLab, Anna University, have been accepted for presentation at the 19th IEEE International Conference on Communication Systems and Networks (COMSNETS 2027), to be held in Bangalore, India, from January 5-9, 2027. The accepted papers are 'BATS: A Behavior-Aware Telemetry Security Framework for UAV-Assisted O-RAN Control Loops', co-authored by Gunasekaran Raja, Karthikeyan Arunachalam, Ajay Mahesh Saritha, Maria Steve Suresh, Krishna Prasath Ramakrishnan, Ganesh Veeramani, and Kapal Dev; 'CURE: A Context and Urgency Aware Traffic Scheduler for 5G UPF Flow Management', co-authored by Karthikeyan Arunachalam, Subhasini Paulpandi, Amsa S, and Gunasekaran Raja; and 'ALMANS: Adaptive Lagrangian Multi-Agent RL for B5G Network Slicing with Heterogeneous QoS Constraints', co-authored by Gunasekaran Raja, Arihanth Parswanath Anathakumar, and Swaminathan R.",
     "images": [
       "./assets/img/comsnets.png"
     ],
@@ -46,6 +46,7 @@
     "title": "NGNLab Research Intern Hari Krishna to Present Paper at IEEE LCN 2026, Portugal",
     "about": "Hari Krishna Ponnuswamy, Research Intern at NGNLab, Anna University, will present the paper 'QuASAAR: Quantum-Assisted Slice-Aware Allocation of Resources for Multi-Objective UPF Placement in 6G Core Networks' at the 51st IEEE Conference on Local Computer Networks (LCN 2026), to be held in Coimbra, Portugal, from October 7–9, 2026. The paper, accepted for presentation at the prestigious IEEE LCN 2026, is the result of an international collaboration between NGNLab, Anna University, Princeton Plasma Physics Laboratory (PPPL), USA, and Utrecht University, The Netherlands. The paper is co-authored by Gunasekaran Raja, Hari Krishna Ponnuswamy, Dakshina Sundari Sethu, Janani Alagar Ramanujam, Suraj Natarajan, Paventhan Arumugam, Nishant Saurabh, and Shantenu Jha.",
     "images": [
+      "./assets/img/ieee_lcn_2026.png",
       "./assets/img/people/Hari.png"
     ],
     "year": 2026

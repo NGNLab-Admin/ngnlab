@@ -1,10 +1,23 @@
-@media screen and (max-width: 1600px) {
+/* @media screen and (max-width: 1600px) {
     .profile section .section-content .personal-section .personal-section-right .other {
         flex-direction: column;
         gap: 1rem;
     }
     .profile section .section-content .personal-section .personal-section-right .other .links {
         padding-left: unset;
+    }
+} */
+
+@media screen and (max-width: 1000px) {
+    .profile section .section-content .personal-section .personal-section-right .other {
+        flex-direction: column;
+        gap: 1rem;
+    }
+    .profile section .section-content .personal-section .personal-section-right .other .links {
+        padding-left: unset;
+    }
+    .profile section .section-content .personal-section .personal-section-right .other .area-of-interests {
+        flex: none;
     }
 }
 @media screen and (max-width: 1000px) {
@@ -71,5 +84,18 @@
     .profile section .publication .details {
         flex-direction: column;
         gap: unset;
+    }
+}
+
+@media screen and (max-width: 600px) {
+    .profile section .invited-talks-container ul li.engagement {
+        flex-direction: column;
+        gap: 0.3rem;
+    }
+}
+
+@media screen and (max-width: 1000px) {
+    .nav-toggle {
+        display: none;
     }
 }
