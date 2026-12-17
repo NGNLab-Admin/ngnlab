@@ -309,51 +309,53 @@ html
     color: #555;
 } */
 
-/* ---------- Moving stats ticker ---------- */
+/* ---------- Stats bar (static) ---------- */
 .profile .stats-ticker {
     background-color: #011F4B;
     color: #fff;
-    overflow: hidden;
-    white-space: nowrap;
-    padding: 0.55rem 0;
+    padding: 0.6rem 1rem;
     margin-top: 1.5rem;
     border-radius: 6px;
-}
-.profile .stats-track {
-    display: flex;
-    width: max-content;
-    animation: stats-scroll 30s linear infinite;
-}
-.profile .stats-ticker:hover .stats-track {
-    animation-play-state: paused;
+    container-type: inline-size;
 }
 .profile .stats-group {
     display: flex;
-    flex-shrink: 0;
+    flex-wrap: wrap;
 }
 .profile .stats-item {
-    font-size: 0.95rem;
-    padding: 0 1.6rem;
     position: relative;
+    flex: 1 1 auto;
+    padding: 0 0.8rem;
+    text-align: center;
+    white-space: nowrap;
+    font-size: 0.95rem;
 }
-.profile .stats-item::after {
-    content: "|";
+.profile .stats-item:not(:last-child)::after {
+    content: "";
     position: absolute;
-    right: -0.2rem;
-    color: rgba(255, 255, 255, 0.35);
+    right: 0;
+    top: 50%;
+    height: 1.2em;
+    transform: translateY(-50%);
+    border-right: 1px solid rgba(255, 255, 255, 0.35);
 }
 .profile .stats-item b {
     color: #C3E1FA;
     font-weight: 700;
     margin-right: 0.2rem;
 }
-@keyframes stats-scroll {
-    from { transform: translateX(0); }
-    to   { transform: translateX(-50%); }
-}
-@media (prefers-reduced-motion: reduce) {
-    .profile .stats-track { animation: none; }
-    .profile .stats-ticker { overflow-x: auto; }
+
+/* Narrow bar (small window or sidebar open on a small screen): wrap into rows, no dividers */
+@container (max-width: 980px) {
+    .profile .stats-group {
+        row-gap: 0.5rem;
+    }
+    .profile .stats-item {
+        font-size: 0.9rem;
+    }
+    .profile .stats-item::after {
+        display: none;
+    }
 }
 
 /* ---------- Timeline (Education & Professional Experience) ---------- */
