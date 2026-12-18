@@ -9,7 +9,7 @@
     "month": 1,
     "day": 5,
     "type": "conference",
-    "domain": ["UAV"],
+    "domain": ["Networks"],
     "selective": true   
     },    
     {
@@ -21,7 +21,7 @@
     "month": 1,
     "day": 5,
     "type": "conference",
-    "domain": ["UAV"],
+    "domain": ["Networks"],
     "selective": true   
     },
     {
@@ -33,7 +33,7 @@
     "month": 1,
     "day": 5,
     "type": "conference",
-    "domain": ["UAV"],
+    "domain": ["UAV","Networks"],
     "selective": true   
     }, 
     {
@@ -43,7 +43,7 @@
     "doi": "https://doi.org/10.1109/OJCOMS.2026.3729664",
     "year": "2026",
     "type": "journal",
-    "domain": ["UAV"],
+    "domain": ["Networks"],
     "selective": true   
     },    
     {
@@ -53,7 +53,7 @@
     "doi": "https://doi.org/10.1109/TCE.2026.3696841",
     "year": "2026",
     "type": "transaction",
-    "domain": ["UAV"],
+    "domain": ["Networks"],
     "selective": true   
     },  
      
@@ -76,7 +76,7 @@
     "month": 12,
     "day": 7,
     "type": "conference",
-    "domain": ["UAV"],
+    "domain": ["Networks"],
     "selective": true   
     }, 
     {
@@ -124,7 +124,7 @@
     "month": 10,
     "day": 7,
     "type": "conference",
-    "domain": ["UAV"],
+    "domain": ["Quantum","Networks"],
     "selective": true   
     },  
     {
@@ -136,7 +136,7 @@
     "month": 8,
     "day": 10,
     "type": "conference",
-    "domain": ["UAV"],
+    "domain": ["Quantum","Networks"],
     "selective": true   
     },
     {
